@@ -1,0 +1,407 @@
+---
+title: "foodfortificationanalysis"
+output: html_document
+date: "2025-08-07"
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+```{r}
+# Load libraries
+library(tidyverse)
+library(here)
+library(viridis)
+library(readxl)
+library(xml2)
+library("RColorBrewer")
+library(foreign)
+library(haven)
+library(Hmisc)
+library(fuzzyjoin)
+```
+
+
+```{r}
+#Load files
+extraction_1 <- read_csv("Data_extraction_Caroline.csv")
+extraction_2 <- read_csv("Data_extraction_Kenya.csv")
+
+df_raw <- read_csv("Data_extraction_all.csv")
+
+#Delete reference rows
+extraction_1 <- extraction_1 %>% 
+  slice(-1)
+
+extraction_2 <- extraction_2 %>% 
+  slice(-1)
+
+#Combne both files
+#df_raw <- bind_rows(extraction_1,extraction_2)
+```
+
+```{r}
+# 2. Tidy column names for ease of use
+df <- df_raw %>%
+  rename(
+    StudyID       = `Study number`,
+    IncomeGroup   = `Income group`,
+    VehicleType   = `Fortified or fortifiable`,
+    DataType      = `Primary versus secondary`,
+    CoverageObj   = `Primary objective is to estimate coverage (yes or no)`,
+    food_type     = `Fortified foods / vehicles`
+  ) %>%
+  mutate(
+    # ensure factors for plotting
+    IncomeGroup = factor(IncomeGroup, levels = c("L","LM","UM","H")),
+    VehicleType = factor(VehicleType, levels = c("Fortified","Fortifiable")),
+    DataType    = factor(DataType, levels = c("Primary data","Secondary data")),
+    CoverageObj = factor(CoverageObj, levels = c("Yes","No"))
+  )
+```
+
+
+```{r}
+
+# 3a. Total number of unique studies
+total_studies <- df %>%
+  distinct(StudyID) %>%
+  count(name = "n_studies")
+
+# 3b. Studies per income group
+studies_by_income <- df %>%
+  distinct(StudyID, IncomeGroup) %>%
+  count(IncomeGroup)
+
+studies_by_region <- df %>% 
+  distinct(StudyID, Region) %>%
+  count(Region) %>% 
+  arrange(desc(Region))
+
+# 3c. Studies by vehicle type (fortified vs fortifiable)
+studies_by_vehicle <- df %>%
+  distinct(StudyID, VehicleType) %>%
+  count(VehicleType)
+
+# 3d. Studies by data type (primary vs secondary)
+studies_by_data <- df %>%
+  distinct(StudyID, DataType) %>%
+  count(DataType)
+
+# 3e. Studies by food vehicle
+studies_by_food <- df %>%
+  distinct(StudyID, food_type) %>%
+  count(food_type)
+
+# (print summaries to console)
+total_studies
+studies_by_income
+studies_by_region
+studies_by_vehicle
+studies_by_data
+studies_by_food
+```
+
+
+
+```{r}
+
+
+# 1) Rename key columns
+df2 <- df_raw %>%
+  rename(
+    StudyID     = `Study number`,
+    IncomeGroup = `Income group`,
+    VehicleType = `Fortified or fortifiable`,
+    DataType    = `Primary versus secondary`,
+    CoverageObj = `Primary objective is to estimate coverage (yes or no)`
+  )
+
+# 2) Collapse to single labels per StudyID:
+#    IncomeGroup: L/LM/UM/H or "Multi"
+#    VehicleType: Fortified / Fortifiable / Both
+#    DataType:    Primary data / Secondary data / Both
+#    CoverageObj: Yes / No / Both
+study_level <- df2 %>%
+  group_by(StudyID) %>%
+  mutate(
+    IncomeGroup_class = case_when(
+      n_distinct(IncomeGroup[!is.na(IncomeGroup)]) > 1 ~ "Multi",
+      n_distinct(IncomeGroup[!is.na(IncomeGroup)]) == 1 ~
+        as.character(dplyr::first(IncomeGroup[!is.na(IncomeGroup)], default = NA_character_)),
+      TRUE ~ "Not stated"
+    ),
+    VehicleType_class = case_when(
+      any(VehicleType == "Fortified",   na.rm = TRUE) &
+      any(VehicleType == "Fortifiable", na.rm = TRUE) ~ "Both",
+      any(VehicleType == "Fortified",   na.rm = TRUE) ~ "Fortified",
+      any(VehicleType == "Fortifiable", na.rm = TRUE) ~ "Fortifiable",
+      TRUE ~ "Not stated"
+    ),
+    DataType_class = case_when(
+      any(DataType == "Primary data",   na.rm = TRUE) &
+      any(DataType == "Secondary data", na.rm = TRUE) ~ "Both",
+      any(DataType == "Primary data",   na.rm = TRUE) ~ "Primary data",
+      any(DataType == "Secondary data", na.rm = TRUE) ~ "Secondary data",
+      TRUE ~ "Not stated"
+    ),
+    CoverageObj_class = case_when(
+      any(CoverageObj == "Yes", na.rm = TRUE) &
+      any(CoverageObj == "No",  na.rm = TRUE) ~ "Both",
+      any(CoverageObj == "Yes", na.rm = TRUE) ~ "Yes",
+      any(CoverageObj == "No",  na.rm = TRUE) ~ "No",
+      TRUE ~ "Not stated"
+    )
+  ) %>%
+  ungroup() %>%
+  distinct(StudyID, .keep_all = TRUE) %>%
+  select(StudyID, IncomeGroup_class, VehicleType_class, DataType_class, CoverageObj_class)
+
+# 3) Quick counts (optional)
+total_studies <- nrow(study_level)
+by_income     <- study_level %>% count(IncomeGroup_class)  %>% mutate(pct = 100*n/sum(n))
+by_vehicle    <- study_level %>% count(VehicleType_class)  %>% mutate(pct = 100*n/sum(n))
+by_data       <- study_level %>% count(DataType_class)     %>% mutate(pct = 100*n/sum(n))
+by_covobj     <- study_level %>% count(CoverageObj_class)  %>% mutate(pct = 100*n/sum(n))
+
+```
+
+
+
+```{r}
+
+##Check for duplicate IDs within each group
+dup_ids <- df %>%
+  group_by(StudyID) %>%
+  filter(n_distinct(DataType) > 1) %>%
+  ungroup() %>%
+  distinct(StudyID)
+
+# To see the full rows for those studies:
+xx <- df %>% filter(StudyID %in% dup_ids$StudyID)
+```
+
+
+
+
+```{r}
+##VehicleType (Fortified vs Fortifiable) by IncomeGroup
+
+denom_vehicle <- df %>%
+  filter(!is.na(IncomeGroup), !is.na(VehicleType)) %>%
+  distinct(StudyID, IncomeGroup) %>%
+  count(IncomeGroup, name = "denom")
+
+vehicle_by_income_pct <- df %>%
+  filter(!is.na(IncomeGroup), !is.na(VehicleType)) %>%
+  distinct(StudyID, IncomeGroup, VehicleType) %>%
+  count(IncomeGroup, VehicleType, name = "n") %>%
+  left_join(denom_vehicle, by = "IncomeGroup") %>%
+  mutate(pct = round(100 * n / denom, 1)) %>%
+  arrange(IncomeGroup, desc(pct))
+
+##Coverage objective (Yes vs No) by IncomeGroup 
+
+
+denom_cov <- df %>%
+  filter(!is.na(IncomeGroup), !is.na(CoverageObj)) %>%
+  distinct(StudyID, IncomeGroup) %>%
+  count(IncomeGroup, name = "denom")
+
+coverage_by_income_pct <- df %>%
+  filter(!is.na(IncomeGroup), !is.na(CoverageObj)) %>%
+  distinct(StudyID, IncomeGroup, CoverageObj) %>%
+  count(IncomeGroup, CoverageObj, name = "n") %>%
+  left_join(denom_cov, by = "IncomeGroup") %>%
+  mutate(pct = round(100 * n / denom, 1)) %>%
+  arrange(IncomeGroup, desc(pct))
+```
+
+```{r}
+## No of publications by year
+
+year_counts <- df %>%
+  filter(!is.na(Year)) %>%
+  group_by(Year) %>%
+  summarise(n_studies = n_distinct(StudyID), .groups = "drop") %>%
+  arrange(Year)
+
+year_counts
+```
+
+```{r}
+# No of publications by country
+
+country_counts <- df %>%
+  filter(!is.na(Country)) %>%
+  distinct(StudyID, Country) %>%    
+  count(Country, name = "n_studies") %>%
+  arrange(desc(n_studies))
+
+country_counts
+```
+
+
+```{r}
+# 2) Distinct studies by COUNTRY within each INCOME GROUP
+country_counts_by_ig <- df %>%
+  filter(!is.na(Country), !is.na(IncomeGroup)) %>%
+  distinct(StudyID, IncomeGroup, Country) %>%  # one row per study×income×country
+  count(IncomeGroup, Country, name = "n_studies") %>%
+  arrange(IncomeGroup, desc(n_studies))
+
+
+```
+
+
+```{r}
+# No of publications by data type - SECONDARY
+data_counts_secondary <- df %>%
+  filter(DataType == 'Secondary data') %>%
+  group_by(`Intake versus content`) %>%
+  summarise(n_studies = n_distinct(StudyID), .groups = "drop") %>%
+  arrange(desc(n_studies))
+
+
+
+```
+
+
+
+```{r}
+# Types of primary data collection
+
+data_counts_primary <- df %>%
+  filter(DataType == 'Primary data') %>%
+  group_by(`Intake versus content`) %>%
+  summarise(n_studies = n_distinct(StudyID), .groups = "drop") %>%
+  arrange(desc(n_studies))
+```
+
+
+```{r}
+# No of publications by intake vs content
+
+data_counts_all <- df %>%
+  group_by(`Intake versus content`) %>%
+  summarise(n_studies = n_distinct(StudyID), .groups = "drop") %>%
+  arrange(desc(n_studies))
+
+```
+
+
+```{r}
+primary_ids <- df %>%
+  filter(DataType == "Primary data", `Intake versus content` == "Content") %>%
+  distinct(StudyID) %>%
+  arrange(StudyID) %>%
+  pull(StudyID)
+
+```
+
+
+```{r}
+# Unique  studies that measured content only in salt
+
+data_counts_food <- df %>%
+  filter(`Intake versus content` == "Content") %>%
+  group_by(food_type) %>%
+  summarise(n_studies = n_distinct(StudyID), .groups = "drop") %>%
+  arrange(desc(n_studies))
+```
+
+
+
+```{r}
+# Unique  studies that measured content and intake only in salt
+
+data_counts_food_both <- df %>%
+  filter(`Intake versus content` == "Intake and content") %>%
+  group_by(food_type) %>%
+  summarise(n_studies = n_distinct(StudyID), .groups = "drop") %>%
+  arrange(desc(n_studies))
+```
+
+
+```{r}
+#publications indicator type- micronutrient content
+
+data_counts_indicator_content <- df %>%
+  filter(`Intake versus content` == "Content") %>%
+  group_by(`Indicator category NEW (USE)`) %>%
+  summarise(n_studies = n_distinct(StudyID), .groups = "drop") %>%
+  arrange(desc(n_studies))
+```
+
+
+```{r}
+#publications indicator type- Intake
+
+data_counts_indicator_intake <- df %>%
+  filter(`Intake versus content` == "Intake") %>%
+  group_by(`Indicator category NEW (USE)`) %>%
+  summarise(n_studies = n_distinct(StudyID), .groups = "drop") %>%
+  arrange(desc(n_studies))
+```
+
+
+```{r}
+#primary publications indicator type for both content and consumption
+
+data_counts_indicator_both <- df %>%
+  filter(`Intake versus content` == "Intake and content") %>%
+  group_by(`Indicator category NEW (USE)`) %>%
+  summarise(n_studies = n_distinct(StudyID), .groups = "drop") %>%
+  arrange(desc(n_studies))
+```
+
+
+
+```{r}
+# Number of food vehicles reporting indicators (primary data)
+data_counts_food_prim <- df %>%
+  filter(DataType == 'Primary data') %>%
+  group_by(`Indicator category`) %>%
+  summarise(n_food_vehicles = n_distinct(food_type), .groups = "drop") %>%
+  arrange(desc(n_food_vehicles))
+
+
+
+```
+
+
+```{r}
+# Number of food vehicles reporting indicators (secondary data)
+data_counts_food_sec <- df %>%
+  filter(DataType == 'Secondary data') %>%
+  group_by(`Indicator category`) %>%
+  summarise(n_food_vehicles = n_distinct(food_type), .groups = "drop") %>%
+  arrange(desc(n_food_vehicles))
+```
+
+
+
+```{r}
+# Number of food vehicles reporting indicators-all
+data_counts_food_fortified <- df %>%
+  filter(VehicleType == 'Fortified') %>%
+  group_by(`Indicator category NEW (USE)`) %>%
+  summarise(n_docs = n_distinct(StudyID), .groups = "drop") %>%
+  arrange(desc(n_docs))
+
+```
+
+
+
+```{r}
+# Number of food vehicles reporting indicators-all(FORTIFIABLE)
+
+data_counts_food_fortifiable <- df %>%
+  filter(VehicleType == 'Fortifiable') %>%
+  group_by(`Indicator category NEW (USE)`) %>%
+  summarise(n_docs = n_distinct(StudyID), .groups = "drop") %>%
+  arrange(desc(n_docs))
+
+```
+

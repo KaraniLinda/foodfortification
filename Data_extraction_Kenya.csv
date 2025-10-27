@@ -1,0 +1,1540 @@
+Study number,Author,Year,Country,Region,Income group,Objective of study,Primary objective is to estimate coverage (yes or no),Population / target group,Fortified or fortifiable,Fortified foods / vehicles ,Primary versus secondary,Data source(s) used,Data inputs,Intake versus content,Data input detail,Methodology / estimation technique,Indicators estimated,Indicator category NEW (USE),Indicator category OLD DONT USE,Validation methods,Software / tools used,Software details (if other),Strengths ,Limitations ,Notes
+Internal reference,"First authors last name. Add a,b,c if name and year repeated. ",Year of publication,Specific country where study/data were collected,Broader WB geographic area,"World Bank income category (low, lower-middle, upper-middle, high) - year of publication",Primary aim of the study,If column F includes aim related to coverage,"Population assessed (e.g., households, women of reproductive age)",Explicitly stated as fortified or fortifiable within study. Assumption will be based on authors. ,"Staple foods analysed (e.g., wheat flour, edible oil",,"Source of data (e.g., DHS, HCES, compliance records)","Variables required - inputs into estimating coverage (e.g., Intake, expenditure, rapid test, laboratory analysis, other)",,"(e.g., 24-hour recall, UIC)","Analytical approach used (e.g., descriptive statistics, inferential statistics, modelling)","Metrics generated (e.g., % effective coverage, adequate coverage, fortifiable foods versus firtified versus up to standards)",,,"How estimates were validated only if validating coverage (e.g., triangulation, biomarkers)","Tools or platforms employed (e.g., Stata, R, Python, SPSS, Excel, other, not stated)",,Their stated strengths specific to coverage estaimation,Their stated limitations specific to coverage estaimation,Any additional important to flag notes
+89,Aaron,2016,India,South Asia,LM,"To assess statewide household coverage of
+the fortified staple food commoditiesin Rajasthan",Yes,Household with a caregiver with a child aged under 2 years old,Fortified,Wheat flour,Primary data,Survey,Intake/usage,Intake and content,Questionnaire (on intake),Inferential statistics,Coverage %: consumption of vehicle: coverage %: consumption of fortifiable vehicle; ,Vehicle,Fortified Vehicle,NA,R,NA,"The survey was spatially representative and population representative of the state.
+Standardized and validated indicators were used to assess need and risk. Program coverage was linked to risk / need using MN and CR statistics.
+Data were analyzed and presented using the Tanahashi bottleneck analysis, which has been proven useful for a wide range of programming.","The method used to determine iron fortification levels in atta wheat flour does not distinguish between intrinsic and added iron. Inconsistencies in flour extraction rates may have resulted in higher levels of intrinsic iron in non-fortified flour samples used to correct the analyses. This may have resulted in the survey underestimating the coverage for consumption of the adequately fortified atta wheat flour.
+Oil specimens were not collected from households. This introduces uncertainty with the interpretation of the fortifiable coverage indicator
+Intake was measured using an indirect approach. Household consumption was apportioned to individuals using the AME approach, which assumes individual intakes are proportional to energy needs and that food is rationed equitably between individuals.
+The survey instruments did not capture foods purchased and consumed outside of the households, such as snacks and restaurant meals.",Used food composition tables to confirm amount consumed
+89,Aaron,2016,India,South Asia,LM,"To assess statewide household coverage of
+the fortified staple food commoditiesin Rajasthan",Yes,Household with a caregiver with a child aged under 2 years old,Fortified,Wheat flour,Primary data,Survey,Laboratory,Intake and content,,Inferential statistics,coverage %: consumption of fortified vehicle; consumption of adequately fortified vehicle,Adequately Fortified,Adequately Fortified,NA,R,NA,"The survey was spatially representative and population representative of the state.
+Standardized and validated indicators were used to assess need and risk. Program coverage was linked to risk / need using MN and CR statistics.
+Data were analyzed and presented using the Tanahashi bottleneck analysis, which has been proven useful for a wide range of programming.","The method used to determine iron fortification levels in atta wheat flour does not distinguish between intrinsic and added iron. Inconsistencies in flour extraction rates may have resulted in higher levels of intrinsic iron in non-fortified flour samples used to correct the analyses. This may have resulted in the survey underestimating the coverage for consumption of the adequately fortified atta wheat flour.
+Oil specimens were not collected from households. This introduces uncertainty with the interpretation of the fortifiable coverage indicator
+Intake was measured using an indirect approach. Household consumption was apportioned to individuals using the AME approach, which assumes individual intakes are proportional to energy needs and that food is rationed equitably between individuals.
+The survey instruments did not capture foods purchased and consumed outside of the households, such as snacks and restaurant meals.",
+89,Aaron,2016,India,South Asia,LM,"To assess statewide household coverage of
+the fortified staple food commoditiesin Rajasthan",Yes,Household with a caregiver with a child aged under 2 years old,Fortified,Edible Oil,Primary data,Survey,Intake/usage,Intake,Questionnaire (on intake and brand),Inferential statistics,Coverage %: consumption of vehicle: coverage %: consumption of fortifiable vehicle; ,Vehicle,Fortified Vehicle,NA,R,NA,"The survey was spatially representative and population representative of the state.
+Standardized and validated indicators were used to assess need and risk. Program coverage was linked to risk / need using MN and CR statistics.
+Data were analyzed and presented using the Tanahashi bottleneck analysis, which has been proven useful for a wide range of programming.","The method used to determine iron fortification levels in atta wheat flour does not distinguish between intrinsic and added iron. Inconsistencies in flour extraction rates may have resulted in higher levels of intrinsic iron in non-fortified flour samples used to correct the analyses. This may have resulted in the survey underestimating the coverage for consumption of the adequately fortified atta wheat flour.
+Oil specimens were not collected from households. This introduces uncertainty with the interpretation of the fortifiable coverage indicator
+Intake was measured using an indirect approach. Household consumption was apportioned to individuals using the AME approach, which assumes individual intakes are proportional to energy needs and that food is rationed equitably between individuals.
+The survey instruments did not capture foods purchased and consumed outside of the households, such as snacks and restaurant meals.",
+89,Aaron,2016,India,South Asia,LM,"To assess statewide household coverage of
+the fortified staple food commoditiesin Rajasthan",Yes,Household with a caregiver with a child aged under 2 years old,Fortified,Salt,Primary data,Survey,Intake/usage,Intake and content,Questionnaire (on intake and brand),Inferential statistics,coverage %: consumption of fortified vehicle; consumption of adequately fortified vehicle,Adequately Fortified,Adequately Fortified,NA,R,NA,"The survey was spatially representative and population representative of the state.
+Standardized and validated indicators were used to assess need and risk. Program coverage was linked to risk / need using MN and CR statistics.
+Data were analyzed and presented using the Tanahashi bottleneck analysis, which has been proven useful for a wide range of programming.","The method used to determine iron fortification levels in atta wheat flour does not distinguish between intrinsic and added iron. Inconsistencies in flour extraction rates may have resulted in higher levels of intrinsic iron in non-fortified flour samples used to correct the analyses. This may have resulted in the survey underestimating the coverage for consumption of the adequately fortified atta wheat flour.
+Oil specimens were not collected from households. This introduces uncertainty with the interpretation of the fortifiable coverage indicator
+Intake was measured using an indirect approach. Household consumption was apportioned to individuals using the AME approach, which assumes individual intakes are proportional to energy needs and that food is rationed equitably between individuals.
+The survey instruments did not capture foods purchased and consumed outside of the households, such as snacks and restaurant meals.",
+89,Aaron,2016,India,South Asia,LM,"To assess statewide household coverage of
+the fortified staple food commoditiesin Rajasthan",Yes,Household with a caregiver with a child aged under 2 years old,Fortified,Salt,Primary data,Survey,Laboratory,Intake and content,Questionnaire (on intake and brand),Inferential statistics,coverage %: consumption of fortified vehicle; consumption of adequately fortified vehicle,Adequately Fortified,Adequately Fortified,NA,R,NA,"The survey was spatially representative and population representative of the state.
+Standardized and validated indicators were used to assess need and risk. Program coverage was linked to risk / need using MN and CR statistics.
+Data were analyzed and presented using the Tanahashi bottleneck analysis, which has been proven useful for a wide range of programming.","The method used to determine iron fortification levels in atta wheat flour does not distinguish between intrinsic and added iron. Inconsistencies in flour extraction rates may have resulted in higher levels of intrinsic iron in non-fortified flour samples used to correct the analyses. This may have resulted in the survey underestimating the coverage for consumption of the adequately fortified atta wheat flour.
+Oil specimens were not collected from households. This introduces uncertainty with the interpretation of the fortifiable coverage indicator
+Intake was measured using an indirect approach. Household consumption was apportioned to individuals using the AME approach, which assumes individual intakes are proportional to energy needs and that food is rationed equitably between individuals.
+The survey instruments did not capture foods purchased and consumed outside of the households, such as snacks and restaurant meals.",
+90,Tang,2022,Malawi,Sub-Saharan Africa,L,"Aimed to estimate the potential contributions of vitamin A–fortified oil and sugar and
+fortified wheat flour (with vitamin A, thiamine, riboflavin, niacin, vitamin B6, folate, vitamin B12,
+iron, and zinc) toward meeting dietary micronutrient requirements in Malawi using a mathematical
+modeling framework.",No,Households,Fortified,Edible Oil,Secondary data,HCES,Expenditure,Intake,NA,Descriptive statistics,"Coverage was estimated as the percentage of households apparently consuming any
+quantity of the food vehicle. ",Vehicle,Fortified Vehicle,NA,R,NA,"For some micronutrients, the analysis revealed fluctuations in the micronutrient supply from the overall diet across seasons, providing a more nuanced picture of the potential contribution of large-scale food fortification.","HCES data (e.g., recall error, foods consumed away from home",
+90,Tang,2022,Malawi,Sub-Saharan Africa,L,"Aimed to estimate the potential contributions of vitamin A–fortified oil and sugar and
+fortified wheat flour (with vitamin A, thiamine, riboflavin, niacin, vitamin B6, folate, vitamin B12,
+iron, and zinc) toward meeting dietary micronutrient requirements in Malawi using a mathematical
+modeling framework.",No,Households,Fortified,Sugar,Secondary data,HCES,Expenditure,Intake,NA,Descriptive statistics,"Coverage was estimated as the percentage of households apparently consuming any
+quantity of the food vehicle. ",Vehicle,Fortified Vehicle,NA,R,NA,"For some micronutrients, the analysis revealed fluctuations in the micronutrient supply from the overall diet across seasons, providing a more nuanced picture of the potential contribution of large-scale food fortification.","HCES data (e.g., recall error, foods consumed away from home",
+90,Tang,2022,Malawi,Sub-Saharan Africa,L,"Aimed to estimate the potential contributions of vitamin A–fortified oil and sugar and
+fortified wheat flour (with vitamin A, thiamine, riboflavin, niacin, vitamin B6, folate, vitamin B12,
+iron, and zinc) toward meeting dietary micronutrient requirements in Malawi using a mathematical
+modeling framework.",No,Households,Fortified,Wheat flour,Secondary data,HCES,Expenditure,Intake,NA,Descriptive statistics,"Coverage was estimated as the percentage of households apparently consuming any
+quantity of the food vehicle. ",Vehicle,Fortified Vehicle,NA,R,NA,"For some micronutrients, the analysis revealed fluctuations in the micronutrient supply from the overall diet across seasons, providing a more nuanced picture of the potential contribution of large-scale food fortification.","HCES data (e.g., recall error, foods consumed away from home",
+91,Mahfouz,2012,Sudan,Sub-Saharan Africa,LM,"(i) study the coverage and variation of different geographical regions of Sudan regarding access to and use of iodized salt, (ii) explore the possible factors which influence the use of iodized salt, (iii) develop recommendations to help in the implementation of the Universal Salt Iodization (USI) strategy in Sudan.",Yes,Households,Fortified,Salt,Secondary data,Household Health Survey ,Rapid test,Content,"Rapid salt-testing kits (RTK), using colour reference indicator. 
+
+
+
+",Descriptive statistics,"% using adequately iodised salt,  i.e. >15 parts per million.",Adequately Fortified,Adequately Fortified,NA,SPSS,NA,NA,"Using only rapid salt-testing kits to determine iodine content was one of the limitations of the study. This method needs to be supported by titration method, using the standard WHO/UNICEF/ICCIDD guidelines. The other limitation was that we could not access the Multiple Indicators Cluster Survey (MICS, 2000) datasets to re-analyze it as we did with SHHS data; this was important since it was possible to explore the trend in population coverage with iodized salt.",
+92,Kumar a,2021,India,South Asia,LM,To assess the extent of recent iodine intake among children from 6 to 15 years of age in the hilly terrain of northern states of India. ,No,Children from 6 months to 15 years of age,Fortified,Salt,Primary data,Survey,Rapid test,Content,Rapid iodized salt testing ,Descriptive statistics,Percentage of children consuming salt with  >30 ppm iodine content ,Vehicle,Fortified Vehicle,NA,Excel,,NA,NA,
+93,Khan,2019,Bangladesh,South Asia,LM,"assesses the determinants of the availability of iodized salt
+at household level in Bangladesh by considering household SES, demographic factors and geographic location
+using Bayesian mixed-effect logistic regression models",No,Households,Fortified,Salt,Secondary data,MICS,Rapid test,Content,NA,Descriptive statistics,% household-level iodized salt in Bangladesh’ was categorized into two scales: iodized salt (if household salt had >0 ppm iodine) and non-iodized salt (if household salt had 0 ppm iodine).,Vehicle,Fortified Vehicle,NA,R,NA,NA,"In the present study, availability of iodized salt was assessed
+through household salt primarily used during food preparation or as table salt; however, it did not account for potentially
+iodized salt consumed through processed foods. Consumption of processed foods is higher in urban areas, which means
+that urban residents have greater scope for intake of iodine
+through this salt (such as in ready meals, processed meats,
+cheese, salty snack foods, instant noodles, etc.), and processed foods are also consumed more frequently in large
+amounts (such as bread and processed cereal products)(60).
+This creates a direct contrast between urban and rural diets
+that might affect the iodine consumption rate among various
+locations and act as a confounding factor in the fitted models.
+However, the secondary data set analysed in the present
+study lacks specific information on general awareness, price,
+convenience, utilization preferences, packaging or availability, which could potentially have some effects on iodized
+salt coverage in households",
+94,van der Haar F,2018,Kenya,Sub-Saharan Africa,LM,"Develop and illustrate a statistical technique to apportion the key
+sources of iodine intake, namely native iodine, processed foods and household salt, from UIC and
+UNaC measurements in spot urine samples, combined with the iodine content (SI) in salt samples
+from the households of the survey target group.",No,Women of reproductive age,Fortified,Salt,Secondary data,Multipurpose micronutrient survey,Laboratory,Content,NA,Descriptive statistics,% household coverage with adequately iodized salt (≥15 mg/kg),Adequately Fortified,Adequately Fortified,"Collaborated with an external service laboratory that provided internal salt and
+urine control samples with known iodine content prior to the surveys, and several rounds of salt and
+urine samples with unknown iodine content before and during the period of urine and salt analyses.",SPSS,NA,NA,NA,
+94,van der Haar F,2018,Senegal,Sub-Saharan Africa,LM,"Develop and illustrate a statistical technique to apportion the key
+sources of iodine intake, namely native iodine, processed foods and household salt, from UIC and
+UNaC measurements in spot urine samples, combined with the iodine content (SI) in salt samples
+from the households of the survey target group.",No,Women of reproductive age,Fortified,Salt,Secondary data,Iodine nutrition survey,Laboratory,Content,NA,Descriptive statistics,% household coverage with adequately iodized salt (≥15 mg/kg),Adequately Fortified,Adequately Fortified,"Collaborated with an external service laboratory that provided internal salt and
+urine control samples with known iodine content prior to the surveys, and several rounds of salt and
+urine samples with unknown iodine content before and during the period of urine and salt analyses.",SPSS,NA,NA,NA,
+94,van der Haar F,2018,India,South Asia,LM,"Develop and illustrate a statistical technique to apportion the key
+sources of iodine intake, namely native iodine, processed foods and household salt, from UIC and
+UNaC measurements in spot urine samples, combined with the iodine content (SI) in salt samples
+from the households of the survey target group.",No,Women of reproductive age,Fortified,Salt,Secondary data,Iodine nutrition survey,Laboratory,Content,NA,Descriptive statistics,% household coverage with adequately iodized salt (≥15 mg/kg),Adequately Fortified,Adequately Fortified,"Collaborated with an external service laboratory that provided internal salt and
+urine control samples with known iodine content prior to the surveys, and several rounds of salt and
+urine samples with unknown iodine content before and during the period of urine and salt analyses.",SPSS,NA,NA,NA,
+95,Obssie,2020,Ethiopia,Sub-Saharan Africa,L,"Aimed to assess the magnitude and factors associated with availability of adequately iodized
+dietary salt at household level in Kore Town, Southeast
+Ethiopia.",No,Households,Fortified,Salt,Primary data,Survey,Intake/usage,Intake and content,"Questionnaire contains queries 
+utilization of iodized salt. ",Descriptive statistics,% households with iodised salt <15 parts per million (inadequately iodized salt) or => 15 parts per million (adequately iodized salt),Adequately Fortified,Adequately Fortified,NA,SPSS,NA,NA,"the study used the rapid test kit to
+determine availability of iodine in the salt, and other
+quantitative methods like titration were not used. seasonal change in the
+availability and accessibility of adequately iodized salt might
+not be addressed by this study due to the nature of the study",
+95,Obssie,2020,Ethiopia,Sub-Saharan Africa,L,"Aimed to assess the magnitude and factors associated with availability of adequately iodized
+dietary salt at household level in Kore Town, Southeast
+Ethiopia.",No,Households,Fortified,Salt,Primary data,Survey,Rapid test,Intake and content,"tablespoon full of salt was collected from each sampled
+household, and the rapid test kit ",Descriptive statistics,% households with iodised salt <15 parts per million (inadequately iodized salt) or => 15 parts per million (adequately iodized salt),Adequately Fortified,Adequately Fortified,NA,SPSS,,NA,"the study used the rapid test kit to
+determine availability of iodine in the salt, and other
+quantitative methods like titration were not used. seasonal change in the
+availability and accessibility of adequately iodized salt might
+not be addressed by this study due to the nature of the study",
+96,Matthys,2013,Tajikistan,Europe & Central Asia,L," iodine status of schoolchildren from selected schools in four pilot districts in
+southern Tajikistan was assessed by a cross-sectional study
+using UIC, serum thyroglobulin concentration, thyroid
+size and iodisation level of salt.",No,"Schoolchildren aged
+seven to eleven years",Fortified,Salt,Primary data,Survey,Rapid test,Content,caretakers of the schoolchildren were asked to provide a handful (~20 g) of cooking salt. S,Descriptive statistics,"%: 0 (no iodine), 1 (insufficiently iodised; 1–14 parts per
+million; ppm iodine), and 2 (adequately iodised; ≥15 ppm
+iodine).",Adequately Fortified,Adequately Fortified,"One quarter of the salt samples per location were
+randomly selected and transferred to the laboratory of the
+SSESS. The samples were examined for iodine content
+using the quantitative titration method, which is the reference method to analyse iodine content in salt samples",Stata,NA,NA,NA,
+97,Yu,2020,China,East Asia & Pacific,UM," the aim of this study
+was to assess household salt iodine concentration and
+iodine status of pregnant women in Zhejiang province,
+China as part of an ongoing programme of evaluation
+and monitoring of IDD",No,Pregnant women,Fortified,Salt,Primary data,Survey,Laboratory,Content,"30 g household table salt sample,",Descriptive statistics," % inadequately iodised (\18 ppm), adequately iodised (18–33 ppm)
+and excessively iodised ([33 ppm).",Adequately Fortified,Adequately Fortified,,SPSS,NA,NA,NA,
+98,Adams,2023,Burkina Faso,Sub-Saharan Africa,L," apply the MINIMOD modelling framework
+and its underlying data to estimate the incremental nutritional
+benefits, costs and cost
+‐effectiveness of adding zinc to Burkina
+Faso's existing wheat flour fortification programme. A",No,Women of reproductive age (WRA) (15-49 years),Fortifiable,Wheat flour,Secondary data,HCES; food composition tables,Intake/usage,Intake,NA,Modelling,"effective coverage was calculated as the percentage of WRA
+moving from inadequate zinc density from dietary intake without any
+intervention to increase zinc intakes to adequate zinc density with
+the introduction of zinc to fortified wheat flour.",Met need,Met need,NA,Not stated,NA,NA,"measurement error inherent in household food consumption data.  Related,
+because food consumed away from home was not adequately
+captured in the data, if food items containing wheat flour are
+commonly consumed outside the home, our estimates of the impact
+of wheat flour fortification may be low. As with most dietary modelling
+studies, it is also possible that the nutrient composition values we
+used (primarily from the 2019 West African FCT) may not be
+accurate for Burkina Faso","To model the contribution of fortified wheat flour, the daily apparent household consumption of wheat flour is multiplied by hypothetical zinc fortification levels,"
+99,Faber,2015,South Africa,Sub-Saharan Africa,UM,"Determine the vitamin A and anthropometric status
+of preschool children in four different geographical areas that
+were purposely selected based on known food consumption
+patterns, particularly in terms of the two staples, bread and
+maize meal; green leafy vegetables, and sheep liver.",No,Children ages 6 to 72 mo,Fortified,Maize,Primary data,Survey,Intake/usage,Intake,24-h dietary recall,Descriptive statistics,"% of participants consuming fortifiable foods (maize, white bread - i..e flour)",Vehicle,Fortified Vehicle,NA,SPSS,,NA,NA,"Food intake reported in household measures was converted into weight
+using the Medical Research Council Food Quantities Manual"
+99,Faber,2015,South Africa,Sub-Saharan Africa,UM,"Determine the vitamin A and anthropometric status
+of preschool children in four different geographical areas that
+were purposely selected based on known food consumption
+patterns, particularly in terms of the two staples, bread and
+maize meal; green leafy vegetables, and sheep liver.",No,Children ages 6 to 72 mo,Fortified,Wheat flour,Primary data,Survey,Intake/usage,Intake,24-h dietary recall,Descriptive statistics,"% of participants consuming fortifiable foods (maize, white bread - i..e flour)",Vehicle,Fortified Vehicle,NA,SPSS,NA,NA,NA,
+100,Gashu ,2018,Ethiopia,Sub-Saharan Africa,L,"Investigated the influence of Se status on the thyroid response of children, 15 mo after
+iodine repletion.",No,"Children from
+the 54–60 mo age group",Fortified,Salt,Secondary data,within a large cluster-randomized trial ,Rapid test,Content,Samples of table salt (approximately 10 g) . rapid test kit,Descriptive statistics,% households with iodised salt <15 parts per million (inadequately iodized salt) or => 15 parts per million (adequately iodized salt),Adequately Fortified,Adequately Fortified,"iodine content of salt
+samples found positive for the RTK were analyzed quantitatively by
+titration",SPSS,NA,NA,NA,
+101,Meng,2013,China,East Asia & Pacific,UM,"aimed to determine whether the
+new iodised salt criterion produced an impact on these groups
+of people, with regard to their iodine status and thyroid
+function.",No,"School children aged 8-10 years
+(both sexes), adults aged 18-45 years (both sexes), 
+pregnant women and lactating women",Fortified,Salt,Primary data,Survey,Laboratory,Content,NA,Descriptive statistics,% coverage of iodised salt,Vehicle,Fortified Vehicle,NA,SPSS,NA,NA,NA,
+102,Mao,2018,China,East Asia & Pacific,UM,"The aim of this study was
+to assess iodine nutritional status among pregnant
+women in Zhejiang Province, after this new standard of
+iodized salt (25 ppm) has been implemented",No,Pregnant women,Fortified,Salt,Primary data,Survey,Laboratory,Content," approximately 50 g of household table salt, which was collected in a plastic bag. ",Descriptive statistics,"% household coverage of non-iodized (< 5 ppm), inadequately iodized (5–
+17.9 ppm), adequately iodized (18–33 ppm), and excessively iodized (> 33 ppm).",Adequately Fortified,Adequately Fortified,NA,SPSS,NA,NA,NA,
+103,Sinha,2011,India,South Asia,LM,"1) To estimate the prevalence of goiter and iodine
+uptake status among pregnant women ofstudy area.
+2) To determine the iodine content of edible salt at
+household and retail shop level in study area.
+3) To ascertain the awareness and practices of
+pregnant women aboutIodineDeficiency Disorders. ",No,Pregnant women,Fortified,Salt,Primary data,Survey,Rapid test,Content,NA,Descriptive statistics,% pregnant women with <15 ppm iodine content in their edible salt,Adequately Fortified,Adequately Fortified,NA,Not stated,NA,NA,NA,
+104,Yan,2021,China,East Asia & Pacific,UM," aimed to provide a specific
+reference and guidance for the management of iodine
+nutrition, thyroid goiter, and nodules among rural and
+urban residents in Guangzhou.",No,"Adults residing in the area for over
+5 years.",Fortified,Salt,Primary data,Survey,No information,Intake,NA,Descriptive statistics,% households covered,Vehicle,Fortified Vehicle,NA,SPSS,NA,NA,NA,
+105,Doggui,2017,Tunisia,"Middle East, North Africa, Afghanistan & Pakistan",LM,"To assess: (i) the adequacy of the Tunisian strategy for
+improving iodine status using both process (quality of households iodized salt) and impact (UIC among
+school-age children) indicators [5]; and (ii) how these indicators varied according to place of residence,
+socio-economic characteristics, and individual characteristics.",No,children aged 6–12 years,Fortified,Salt,Primary data,Survey,Laboratory,Content,"salt sample from home (approximately 30 g),",Descriptive statistics,"% participants non-iodized when concentration was null, inadequately iodized for non-zero
+concentration but <15, and excessively for ≥25 (≥27 in accordance with Tunisian legislation).",Adequately Fortified,Adequately Fortified,NA,Stata,NA,NA,NA,
+106,Kant,2017,India,South Asia,LM,"to assess
+the iodine nutrition status among pregnant women who were
+attending a secondary care subdistrict hospital (SDH) in the
+district of Faridabad, Haryana.",No,Pregnant women,Fortified,Salt,Primary data,Survey,Laboratory,Content, household salt samples were collected ,Descriptive statistics,"%  of pregnant women using adequately iodized
+salt (≥15 ppm iodine)",Adequately Fortified,Adequately Fortified,NA,SPSS,NA,NA,NA,
+107,Joompa,2025,Thailand,East Asia & Pacific,UM,"Aims to determine
+the iodine status of Indigenous communities of two priority
+population subgroups, including SAC and WRA, and to investigate
+the iodine content in household salt",No,Households,Fortified,Salt,Primary data,Survey,Intake/usage,Intake and content,Questionnaire  intent to purchase iodised salt for household consumption;,Descriptive statistics,% households consumed salt with adequate iodine content (15-40 ppm),Adequately Fortified,Adequately Fortified,NA,SPSS,NA,NA,NA,
+107,Joompa,2025,Thailand,East Asia & Pacific,UM,"Aims to determine
+the iodine status of Indigenous communities of two priority
+population subgroups, including SAC and WRA, and to investigate
+the iodine content in household salt",No,Households,Fortified,Salt,Primary data,Survey,Laboratory,Intake and content,iodometric titration technique,Descriptive statistics,% households consumed salt with adequate iodine content (15-40 ppm),Adequately Fortified,Adequately Fortified,NA,SPSS,NA,NA,NA,
+108,Wu,2025,China,East Asia & Pacific,UM,"to understand the iodine intake level of residents in
+island province, the iodine nutrition status of the population, the
+relationship between iodine and thyroid disease, and whether to
+continue to eat iodized salt, we conducted a cross-sectional survey
+in all districts and counties of Hainan Province, providing scientific
+basis for the prevention and control of IDD in island areas",No,Households,Fortified,Salt,Primary data,Survey,Intake/usage,Intake and content,Food frequency questionnaire,,% iodized salt coverage,Vehicle,Fortified Vehicle,,,,,,
+108,Wu,2025,China,East Asia & Pacific,UM,"to understand the iodine intake level of residents in
+island province, the iodine nutrition status of the population, the
+relationship between iodine and thyroid disease, and whether to
+continue to eat iodized salt, we conducted a cross-sectional survey
+in all districts and counties of Hainan Province, providing scientific
+basis for the prevention and control of IDD in island areas",No,Households,Fortified,Salt,Primary data,Survey,Laboratory,Intake and content,,Descriptive statistics,% qualified iodized salt consumption rate,Adequately Fortified,Adequately Fortified,NA,SPSS,NA,NA,NA,Unsure what qualified iodized salt consumption rate means? 
+109,Wassie,2018,Ethiopia,Sub-Saharan Africa,L,"assessed the iodine status in
+Dabat District and assess agreement between two
+markers of iodine status of the population namely the
+median UIC and prevalence of goiter in school-age (6–
+12 years) children.",No,Households,Fortified,Salt,Primary data,Survey,Rapid test,Content,A tablespoon of salt was collected from each household,Descriptive statistics,"coverage of iodized salt use was
+calculated as the proportion of households having salt
+iodine content > 0 ppm among all households included
+in the study.",Vehicle,Fortified Vehicle,NA,SPSS,NA,NA,NA,
+110,Chakrabati ,2018,India,South Asia,LM,"examined whether PDS fortified wheat distributed in
+two Indian states—Punjab (PN) and Tamil Nadu (TN)—between 2008
+and 2012 affected Hb levels and anaemia prevalence among pregnant
+women, using pregnant women in neighbouring states where PDS fortified wheat was not rolled out as controls.",No,Pregnant women,Fortified,Wheat flour,Secondary data,HCES,Intake/usage,Intake,Consumption of PDS rice/wheat,Descriptive statistics,% consumed fortified vehicle,Vehicle,Fortified Vehicle,NA,Not stated,NA,NA," potential for confounding
+effects due to the gap between surveys. The DID analysis covered a
+long period (nearly 10‐year gap between preobservation and
+postobservation), which render the estimates susceptible to time‐
+varying confounders. For instance, there were improvements in the
+functioning of the PDS, public health system, and various social assistance programmes such as pension schemes during the study period,
+with variation across states in the extent of these improvements. Correlation between such state‐level changes and introduction of flour
+fortification would yield biased estimates of the effect of fortification","To determine the causal effect of introducing fortified wheat in the
+PDS, we estimated Equation 1.
+Y ¼ β0 þ β1Trend þ β2Intervention þ β3DID þ X þ Ɛ"
+111,Hilty,2010,Liechtenstein,Europe & Central Asia,H,"The aim of
+the present study was to assess iodine status in Liechtenstein
+by determining urinary iodine concentrations (UIC) in
+schoolchildren and the iodine content of household salt. ",No,Schoolchildren aged 6–12 years,Fortified,Salt,Primary data,Survey,Laboratory,Content,Salt sample,Descriptive statistics," %  adequately iodised, i.e. they had iodine concentrations >=15 ppm",Adequately Fortified,Adequately Fortified,NA,SPSS,NA,NA,NA,
+112,Williams,2021,Malawi,Sub-Saharan Africa,L,coverage of major vitamin A interventions and vitamin A biomarkers reflecting VAD and elevated vitamin A liver stores.,Yes,Households,Fortified,Sugar,Secondary data,National Micronutrient Survey,Intake/usage,Intake and content,questionnaire was administered to determine presence of fortified foods ,Descriptive statistics,% coverage of fortifed oil / sugar (see validation column),Vehicle,Fortified Vehicle,"Pretested control samples, prepared in house and of known concentration, were randomly selected and run at regular intervals during the food sample testing for quality control purposes.  Coverage of fortified sugar or oil was defined as a household that had the food sample available and a laboratory value was reported from the sample that indicated RE at or above the limit of detection.",Other,SAS,NA,NA,
+112,Williams,2021,Malawi,Sub-Saharan Africa,L,coverage of major vitamin A interventions and vitamin A biomarkers reflecting VAD and elevated vitamin A liver stores.,Yes,Households,Fortified,Sugar,Secondary data,National Micronutrient Survey,Laboratory,Intake and content,4 tablespoons (50 g) of sugar collected from sampled households,Descriptive statistics,% coverage of fortifed oil / sugar (see validation column),Vehicle,Fortified Vehicle,"Pretested control samples, prepared in house and of known concentration, were randomly selected and run at regular intervals during the food sample testing for quality control purposes.  Coverage of fortified sugar or oil was defined as a household that had the food sample available and a laboratory value was reported from the sample that indicated RE at or above the limit of detection.",Other,SAS,NA,NA,
+112,Williams,2021,Malawi,Sub-Saharan Africa,L,coverage of major vitamin A interventions and vitamin A biomarkers reflecting VAD and elevated vitamin A liver stores.,Yes,Households,Fortified,Edible Oil,Secondary data,National Micronutrient Survey,Intake/usage,Intake and content,questionnaire was administered to determine presence of fortified foods ,Descriptive statistics,% coverage of fortifed oil / sugar (see validation column),Vehicle,Fortified Vehicle,"Pretested control samples, prepared in house and of known concentration, were randomly selected and run at regular intervals during the food sample testing for quality control purposes.  Coverage of fortified sugar or oil was defined as a household that had the food sample available and a laboratory value was reported from the sample that indicated RE at or above the limit of detection.",Other,SAS,NA,NA,
+112,Williams,2021,Malawi,Sub-Saharan Africa,L,coverage of major vitamin A interventions and vitamin A biomarkers reflecting VAD and elevated vitamin A liver stores.,Yes,Households,Fortified,Edible Oil,Secondary data,National Micronutrient Survey,Laboratory,Intake and content,7 mL of cooking oil collected from sampled households,Descriptive statistics,% coverage of fortifed oil / sugar (see validation column),Vehicle,Fortified Vehicle,"Pretested control samples, prepared in house and of known concentration, were randomly selected and run at regular intervals during the food sample testing for quality control purposes.  Coverage of fortified sugar or oil was defined as a household that had the food sample available and a laboratory value was reported from the sample that indicated RE at or above the limit of detection.",Other,SAS,NA,NA,
+113,Qiao,2024,China,East Asia & Pacific,UM," aimed to provide a theoretical support for the
+prevention and control of iodine deficiency-related diseases in children 8-10
+years of age and pregnant women in Bayannur City, PR China, by monitoring
+prevalence of iodine deficiency.",No,Children; pregnant women,Fortified,Salt,Primary data,Survey,Laboratory,Content,"S a l t s a m p l e s ( 3 0 - 5 0 g ) we r e
+collected in plastic bags, ",Descriptive statistics,"percent samples w i t h i o d i d e c o n t e n t ≥ 5 m g / k g ,
+“qualified” salt iodine coverage
+rate as the percent samples with
+i o d i d e c o n t e n t o f 1 8 - 3 3 m g / k g
+among samples with iodide content
+≥5 mg/kg; “qualified” iodized salt
+consumption rate as the percent
+household samples with iodide
+content of 18-33 mg/kg; and noniodized salt coverage rate as the
+percent salt samples with iodide
+content <5 mg/kg",Adequately Fortified,Adequately Fortified,NA,SPSS,NA,NA,NA,
+114,Vosti,2023,Cameroon,Sub-Saharan Africa,LM," Will the cost-effective set of MIPs that
+address dietary adequacy be different from the set that would emerge
+if the objective were to save lives?a",No,Young children; WRA,Fortified,Wheat flour,Secondary data,2009 dietary intake survey,Intake/usage,Intake,24 hour recall; SIMPLE Macro; ,Modelling,"Effective coverage represents the number (or %) of individuals with inadequate intake of a
+given MN who achieve adequate intake status thanks to one or more MIPs",Met need,Met need,NA,Not stated,NA,NA,"uncertainty remains around some of the key
+model parameters related to effective coverage, especially in the context of zinc and lives saved. Uncertainty also remains regarding the
+life-saving potential of VA. This uncertainty influences the estimated
+impacts of the intervention programs, independently and jointly",
+114,Vosti,2023,Cameroon,Sub-Saharan Africa,LM," Will the cost-effective set of MIPs that
+address dietary adequacy be different from the set that would emerge
+if the objective were to save lives?a",No,Young children; WRA,Fortified,Edible Oil,Secondary data,2009 dietary intake survey,Intake/usage,Intake,25 hour recall; SIMPLE Macro;,Modelling,"Effective coverage represents the number (or %) of individuals with inadequate intake of a
+given MN who achieve adequate intake status thanks to one or more MIPs",Met need,Met need,NA,Not stated,NA,NA,"uncertainty remains around some of the key
+model parameters related to effective coverage, especially in the context of zinc and lives saved. Uncertainty also remains regarding the
+life-saving potential of VA. This uncertainty influences the estimated
+impacts of the intervention programs, independently and jointly",
+114,Vosti,2023,Cameroon,Sub-Saharan Africa,LM," Will the cost-effective set of MIPs that
+address dietary adequacy be different from the set that would emerge
+if the objective were to save lives?a",No,Young children: WRA,Fortified,Bouillon cubes,Secondary data,2009 dietary intake survey,Intake/usage,Intake,26 hour recall; SIMPLE Macro;,Modelling,"Effective coverage represents the number (or %) of individuals with inadequate intake of a
+given MN who achieve adequate intake status thanks to one or more MIPs",Met need,Met need,NA,Not stated,NA,NA,"uncertainty remains around some of the key
+model parameters related to effective coverage, especially in the context of zinc and lives saved. Uncertainty also remains regarding the
+life-saving potential of VA. This uncertainty influences the estimated
+impacts of the intervention programs, independently and jointly",
+115,Harris-Fry,2022,Bangladesh,South Asia,LM,"aims to provide constructive solutions for how we can use
+HCES data to identify foods to fortify and accurately model the coverage
+and potential effects of fortification on micronutrient deficiencies and
+excess in men and women – in the absence of large-scale, nationally
+representative data on intra-household food allocation, which are often
+cost prohibitive",Yes,"Women, men",Fortified,Rice,Secondary data,"Bangladesh
+Integrated Household Survey 2018 - 19",Intake/usage,Intake,24 hour recall;  ,Modelling,"% women and % men consuming any fortifiable foods 
+",Vehicle,Fortified Vehicle,NA,Not stated,NA,"method
+almost eliminates bias in intakes of commonly consumed foods, t",", though
+does not resolve poor and heteroskedastic agreement between HCES and
+24HR. ",
+115,Harris-Fry,2022,Bangladesh,South Asia,LM,"aims to provide constructive solutions for how we can use
+HCES data to identify foods to fortify and accurately model the coverage
+and potential effects of fortification on micronutrient deficiencies and
+excess in men and women – in the absence of large-scale, nationally
+representative data on intra-household food allocation, which are often
+cost prohibitive",Yes,"Women, men",Fortified,Rice,Secondary data,"Bangladesh
+Integrated Household Survey",Intake/usage,Intake,24 hour recall;  current fortification standards ( fortificant per gram); Average Requirements; Upper limit; bioavailabilty %; conversion factor for folic acid to folate ,Modelling,% effective coverage women and men based on: ‘24HR’: 24-hour recall data. ,Met need,Met need,NA,Not stated,NA,"method
+almost eliminates bias in intakes of commonly consumed foods, t",", though
+does not resolve poor and heteroskedastic agreement between HCES and
+24HR. ",
+115,Harris-Fry,2022,Bangladesh,South Asia,LM,"aims to provide constructive solutions for how we can use
+HCES data to identify foods to fortify and accurately model the coverage
+and potential effects of fortification on micronutrient deficiencies and
+excess in men and women – in the absence of large-scale, nationally
+representative data on intra-household food allocation, which are often
+cost prohibitive",Yes,"Women, men",Fortified,Rice,Secondary data,"Bangladesh
+Integrated Household Survey",Intake/usage,Intake,7-day recall,Modelling,"% women and % men consuming any fortifiable foods 
+",Vehicle,Fortified Vehicle,NA,Not stated,NA,"method
+almost eliminates bias in intakes of commonly consumed foods, t",", though
+does not resolve poor and heteroskedastic agreement between HCES and
+24HR. ",
+115,Harris-Fry,2022,Bangladesh,South Asia,LM,"aims to provide constructive solutions for how we can use
+HCES data to identify foods to fortify and accurately model the coverage
+and potential effects of fortification on micronutrient deficiencies and
+excess in men and women – in the absence of large-scale, nationally
+representative data on intra-household food allocation, which are often
+cost prohibitive",Yes,"Women, men",Fortified,Rice,Secondary data,"Bangladesh
+Integrated Household Survey",Intake/usage,Intake,7 day recall;  current fortification standards ( fortificant per gram); Average Requirements; Upper limit; bioavailabilty %; conversion factor for folic acid to folate; AME inputs ,Modelling,% effective coverage women and men based on: HCES: AME. ,Met need,Met need,NA,Not stated,NA,"method
+almost eliminates bias in intakes of commonly consumed foods, t",", though
+does not resolve poor and heteroskedastic agreement between HCES and
+24HR. ",
+115,Harris-Fry,2022,Bangladesh,South Asia,LM,"aims to provide constructive solutions for how we can use
+HCES data to identify foods to fortify and accurately model the coverage
+and potential effects of fortification on micronutrient deficiencies and
+excess in men and women – in the absence of large-scale, nationally
+representative data on intra-household food allocation, which are often
+cost prohibitive",Yes,"Women, men",Fortified,Rice,Secondary data,"Bangladesh
+Integrated Household Survey",Intake/usage,Intake,7 day recall;  current fortification standards ( fortificant per gram); Average Requirements; Upper limit; bioavailabilty %; conversion factor for folic acid to folate; Local intake inputs ,Modelling,% effective coverage women and men based on: HCES: local,Met need,Met need,NA,Not stated,NA,"method
+almost eliminates bias in intakes of commonly consumed foods, t",", though
+does not resolve poor and heteroskedastic agreement between HCES and
+24HR. ",
+115,Harris-Fry,2022,Bangladesh,South Asia,LM,"aims to provide constructive solutions for how we can use
+HCES data to identify foods to fortify and accurately model the coverage
+and potential effects of fortification on micronutrient deficiencies and
+excess in men and women – in the absence of large-scale, nationally
+representative data on intra-household food allocation, which are often
+cost prohibitive",Yes,"Women, men",Fortified,Wheat flour,Secondary data,"Bangladesh
+Integrated Household Survey",Intake/usage,Intake,24 hour recall;  ,Modelling,"% women and % men consuming any fortifiable foods 
+",Vehicle,Fortified Vehicle,NA,Not stated,NA,"method
+almost eliminates bias in intakes of commonly consumed foods, t",", though
+does not resolve poor and heteroskedastic agreement between HCES and
+24HR. ",
+115,Harris-Fry,2022,Bangladesh,South Asia,LM,"aims to provide constructive solutions for how we can use
+HCES data to identify foods to fortify and accurately model the coverage
+and potential effects of fortification on micronutrient deficiencies and
+excess in men and women – in the absence of large-scale, nationally
+representative data on intra-household food allocation, which are often
+cost prohibitive",Yes,"Women, men",Fortified,Wheat flour,Secondary data,"Bangladesh
+Integrated Household Survey",Intake/usage,Intake,24 hour recall;  current fortification standards ( fortificant per gram); Average Requirements; Upper limit; bioavailabilty %; conversion factor for folic acid to folate ,Modelling,% effective coverage women and men based on: ‘24HR’: 24-hour recall data. ,Met need,Met need,NA,Not stated,NA,"method
+almost eliminates bias in intakes of commonly consumed foods, t",", though
+does not resolve poor and heteroskedastic agreement between HCES and
+24HR. ",
+115,Harris-Fry,2022,Bangladesh,South Asia,LM,"aims to provide constructive solutions for how we can use
+HCES data to identify foods to fortify and accurately model the coverage
+and potential effects of fortification on micronutrient deficiencies and
+excess in men and women – in the absence of large-scale, nationally
+representative data on intra-household food allocation, which are often
+cost prohibitive",Yes,"Women, men",Fortified,Wheat flour,Secondary data,"Bangladesh
+Integrated Household Survey",Intake/usage,Intake,7-day recall,Modelling,"% women and % men consuming any fortifiable foods 
+",Vehicle,Fortified Vehicle,NA,Not stated,NA,"method
+almost eliminates bias in intakes of commonly consumed foods, t",", though
+does not resolve poor and heteroskedastic agreement between HCES and
+24HR. ",
+115,Harris-Fry,2022,Bangladesh,South Asia,LM,"aims to provide constructive solutions for how we can use
+HCES data to identify foods to fortify and accurately model the coverage
+and potential effects of fortification on micronutrient deficiencies and
+excess in men and women – in the absence of large-scale, nationally
+representative data on intra-household food allocation, which are often
+cost prohibitive",Yes,"Women, men",Fortified,Wheat flour,Secondary data,"Bangladesh
+Integrated Household Survey",Intake/usage,Intake,7 day recall;  current fortification standards ( fortificant per gram); Average Requirements; Upper limit; bioavailabilty %; conversion factor for folic acid to folate; AME inputs ,Modelling,% effective coverage women and men based on: HCES: AME. ,Met need,Met need,NA,Not stated,NA,"method
+almost eliminates bias in intakes of commonly consumed foods, t",", though
+does not resolve poor and heteroskedastic agreement between HCES and
+24HR. ",
+115,Harris-Fry,2022,Bangladesh,South Asia,LM,"aims to provide constructive solutions for how we can use
+HCES data to identify foods to fortify and accurately model the coverage
+and potential effects of fortification on micronutrient deficiencies and
+excess in men and women – in the absence of large-scale, nationally
+representative data on intra-household food allocation, which are often
+cost prohibitive",Yes,"Women, men",Fortified,Wheat flour,Secondary data,"Bangladesh
+Integrated Household Survey",Intake/usage,Intake,7 day recall;  current fortification standards ( fortificant per gram); Average Requirements; Upper limit; bioavailabilty %; conversion factor for folic acid to folate; Local intake inputs ,Modelling,% effective coverage women and men based on: HCES: local,Met need,Met need,NA,Not stated,NA,"method
+almost eliminates bias in intakes of commonly consumed foods, t",", though
+does not resolve poor and heteroskedastic agreement between HCES and
+24HR. ",
+115,Harris-Fry,2022,Bangladesh,South Asia,LM,"aims to provide constructive solutions for how we can use
+HCES data to identify foods to fortify and accurately model the coverage
+and potential effects of fortification on micronutrient deficiencies and
+excess in men and women – in the absence of large-scale, nationally
+representative data on intra-household food allocation, which are often
+cost prohibitive",Yes,"Women, men",Fortified,Edible Oil,Secondary data,"Bangladesh
+Integrated Household Survey",Intake/usage,Intake,24 hour recall;  ,Modelling,"% women and % men consuming any fortifiable foods 
+",Vehicle,Fortified Vehicle,NA,Not stated,NA,"method
+almost eliminates bias in intakes of commonly consumed foods, t",", though
+does not resolve poor and heteroskedastic agreement between HCES and
+24HR. ",
+115,Harris-Fry,2022,Bangladesh,South Asia,LM,"aims to provide constructive solutions for how we can use
+HCES data to identify foods to fortify and accurately model the coverage
+and potential effects of fortification on micronutrient deficiencies and
+excess in men and women – in the absence of large-scale, nationally
+representative data on intra-household food allocation, which are often
+cost prohibitive",Yes,"Women, men",Fortified,Edible Oil,Secondary data,"Bangladesh
+Integrated Household Survey",Intake/usage,Intake,24 hour recall;  current fortification standards ( fortificant per gram); Average Requirements; Upper limit; bioavailabilty %; conversion factor for folic acid to folate ,Modelling,% effective coverage women and men based on: ‘24HR’: 24-hour recall data. ,Met need,Met need,NA,Not stated,NA,"method
+almost eliminates bias in intakes of commonly consumed foods, t",", though
+does not resolve poor and heteroskedastic agreement between HCES and
+24HR. ",
+115,Harris-Fry,2022,Bangladesh,South Asia,LM,"aims to provide constructive solutions for how we can use
+HCES data to identify foods to fortify and accurately model the coverage
+and potential effects of fortification on micronutrient deficiencies and
+excess in men and women – in the absence of large-scale, nationally
+representative data on intra-household food allocation, which are often
+cost prohibitive",Yes,"Women, men",Fortified,Edible Oil,Secondary data,"Bangladesh
+Integrated Household Survey",Intake/usage,Intake,7-day recall,Modelling,"% women and % men consuming any fortifiable foods 
+",Vehicle,Fortified Vehicle,NA,Not stated,NA,"method
+almost eliminates bias in intakes of commonly consumed foods, t",", though
+does not resolve poor and heteroskedastic agreement between HCES and
+24HR. ",
+115,Harris-Fry,2022,Bangladesh,South Asia,LM,"aims to provide constructive solutions for how we can use
+HCES data to identify foods to fortify and accurately model the coverage
+and potential effects of fortification on micronutrient deficiencies and
+excess in men and women – in the absence of large-scale, nationally
+representative data on intra-household food allocation, which are often
+cost prohibitive",Yes,"Women, men",Fortified,Edible Oil,Secondary data,"Bangladesh
+Integrated Household Survey",Intake/usage,Intake,7 day recall;  current fortification standards ( fortificant per gram); Average Requirements; Upper limit; bioavailabilty %; conversion factor for folic acid to folate; AME inputs ,Modelling,% effective coverage women and men based on: HCES: AME. ,Met need,Met need,NA,Not stated,NA,"method
+almost eliminates bias in intakes of commonly consumed foods, t",", though
+does not resolve poor and heteroskedastic agreement between HCES and
+24HR. ",
+115,Harris-Fry,2022,Bangladesh,South Asia,LM,"aims to provide constructive solutions for how we can use
+HCES data to identify foods to fortify and accurately model the coverage
+and potential effects of fortification on micronutrient deficiencies and
+excess in men and women – in the absence of large-scale, nationally
+representative data on intra-household food allocation, which are often
+cost prohibitive",Yes,"Women, men",Fortified,Edible Oil,Secondary data,"Bangladesh
+Integrated Household Survey",Intake/usage,Intake,7 day recall;  current fortification standards ( fortificant per gram); Average Requirements; Upper limit; bioavailabilty %; conversion factor for folic acid to folate; Local intake inputs ,Modelling,% effective coverage women and men based on: HCES: local,Met need,Met need,NA,Not stated,NA,"method
+almost eliminates bias in intakes of commonly consumed foods, t",", though
+does not resolve poor and heteroskedastic agreement between HCES and
+24HR. ",
+115,Harris-Fry,2022,Bangladesh,South Asia,LM,"aims to provide constructive solutions for how we can use
+HCES data to identify foods to fortify and accurately model the coverage
+and potential effects of fortification on micronutrient deficiencies and
+excess in men and women – in the absence of large-scale, nationally
+representative data on intra-household food allocation, which are often
+cost prohibitive",Yes,"Women, men",Fortified,Salt,Secondary data,"Bangladesh
+Integrated Household Survey",Intake/usage,Intake,24 hour recall;  ,Modelling,"% women and % men consuming any fortifiable foods 
+",Vehicle,Fortified Vehicle,NA,Not stated,NA,"method
+almost eliminates bias in intakes of commonly consumed foods, t",", though
+does not resolve poor and heteroskedastic agreement between HCES and
+24HR. ",
+115,Harris-Fry,2022,Bangladesh,South Asia,LM,"aims to provide constructive solutions for how we can use
+HCES data to identify foods to fortify and accurately model the coverage
+and potential effects of fortification on micronutrient deficiencies and
+excess in men and women – in the absence of large-scale, nationally
+representative data on intra-household food allocation, which are often
+cost prohibitive",Yes,"Women, men",Fortified,Salt,Secondary data,"Bangladesh
+Integrated Household Survey",Intake/usage,Intake,24 hour recall;  current fortification standards ( fortificant per gram); Average Requirements; Upper limit; bioavailabilty %; conversion factor for folic acid to folate ,Modelling,% effective coverage women and men based on: ‘24HR’: 24-hour recall data. ,Met need,Met need,NA,Not stated,NA,"method
+almost eliminates bias in intakes of commonly consumed foods, t",", though
+does not resolve poor and heteroskedastic agreement between HCES and
+24HR. ",
+115,Harris-Fry,2022,Bangladesh,South Asia,LM,"aims to provide constructive solutions for how we can use
+HCES data to identify foods to fortify and accurately model the coverage
+and potential effects of fortification on micronutrient deficiencies and
+excess in men and women – in the absence of large-scale, nationally
+representative data on intra-household food allocation, which are often
+cost prohibitive",Yes,"Women, men",Fortified,Salt,Secondary data,"Bangladesh
+Integrated Household Survey",Intake/usage,Intake,7-day recall,Modelling,"% women and % men consuming any fortifiable foods 
+",Vehicle,Fortified Vehicle,NA,Not stated,NA,"method
+almost eliminates bias in intakes of commonly consumed foods, t",", though
+does not resolve poor and heteroskedastic agreement between HCES and
+24HR. ",
+115,Harris-Fry,2022,Bangladesh,South Asia,LM,"aims to provide constructive solutions for how we can use
+HCES data to identify foods to fortify and accurately model the coverage
+and potential effects of fortification on micronutrient deficiencies and
+excess in men and women – in the absence of large-scale, nationally
+representative data on intra-household food allocation, which are often
+cost prohibitive",Yes,"Women, men",Fortified,Salt,Secondary data,"Bangladesh
+Integrated Household Survey",Intake/usage,Intake,7 day recall;  current fortification standards ( fortificant per gram); Average Requirements; Upper limit; bioavailabilty %; conversion factor for folic acid to folate; AME inputs ,Modelling,% effective coverage women and men based on: HCES: AME. ,Met need,Met need,NA,Not stated,NA,"method
+almost eliminates bias in intakes of commonly consumed foods, t",", though
+does not resolve poor and heteroskedastic agreement between HCES and
+24HR. ",
+115,Harris-Fry,2022,Bangladesh,South Asia,LM,"aims to provide constructive solutions for how we can use
+HCES data to identify foods to fortify and accurately model the coverage
+and potential effects of fortification on micronutrient deficiencies and
+excess in men and women – in the absence of large-scale, nationally
+representative data on intra-household food allocation, which are often
+cost prohibitive",Yes,"Women, men",Fortified,Salt,Secondary data,"Bangladesh
+Integrated Household Survey",Intake/usage,Intake,7 day recall;  current fortification standards ( fortificant per gram); Average Requirements; Upper limit; bioavailabilty %; conversion factor for folic acid to folate; Local intake inputs ,Modelling,% effective coverage women and men based on: HCES: local,Met need,Met need,NA,Not stated,NA,"method
+almost eliminates bias in intakes of commonly consumed foods, t",", though
+does not resolve poor and heteroskedastic agreement between HCES and
+24HR. ",
+115,Harris-Fry,2022,Bangladesh,South Asia,LM,"aims to provide constructive solutions for how we can use
+HCES data to identify foods to fortify and accurately model the coverage
+and potential effects of fortification on micronutrient deficiencies and
+excess in men and women – in the absence of large-scale, nationally
+representative data on intra-household food allocation, which are often
+cost prohibitive",Yes,"Women, men",Fortifiable,Sugar,Secondary data,"Bangladesh
+Integrated Household Survey",Intake/usage,Intake,24 hour recall;  ,Modelling,"% women and % men consuming any fortifiable foods 
+",Vehicle,Fortifiable Vehicle ,NA,Not stated,NA,"method
+almost eliminates bias in intakes of commonly consumed foods, t",", though
+does not resolve poor and heteroskedastic agreement between HCES and
+24HR. ",
+115,Harris-Fry,2022,Bangladesh,South Asia,LM,"aims to provide constructive solutions for how we can use
+HCES data to identify foods to fortify and accurately model the coverage
+and potential effects of fortification on micronutrient deficiencies and
+excess in men and women – in the absence of large-scale, nationally
+representative data on intra-household food allocation, which are often
+cost prohibitive",Yes,"Women, men",Fortifiable,Sugar,Secondary data,"Bangladesh
+Integrated Household Survey",Intake/usage,Intake,24 hour recall;  current fortification standards ( fortificant per gram); Average Requirements; Upper limit; bioavailabilty %; conversion factor for folic acid to folate ,Modelling,% effective coverage women and men based on: ‘24HR’: 24-hour recall data. ,Met need,Met need,NA,Not stated,NA,"method
+almost eliminates bias in intakes of commonly consumed foods, t",", though
+does not resolve poor and heteroskedastic agreement between HCES and
+24HR. ",
+115,Harris-Fry,2022,Bangladesh,South Asia,LM,"aims to provide constructive solutions for how we can use
+HCES data to identify foods to fortify and accurately model the coverage
+and potential effects of fortification on micronutrient deficiencies and
+excess in men and women – in the absence of large-scale, nationally
+representative data on intra-household food allocation, which are often
+cost prohibitive",Yes,"Women, men",Fortifiable,Sugar,Secondary data,"Bangladesh
+Integrated Household Survey",Intake/usage,Intake,7-day recall,Modelling,"% women and % men consuming any fortifiable foods 
+",Vehicle,Fortifiable Vehicle ,NA,Not stated,NA,"method
+almost eliminates bias in intakes of commonly consumed foods, t",", though
+does not resolve poor and heteroskedastic agreement between HCES and
+24HR. ",
+115,Harris-Fry,2022,Bangladesh,South Asia,LM,"aims to provide constructive solutions for how we can use
+HCES data to identify foods to fortify and accurately model the coverage
+and potential effects of fortification on micronutrient deficiencies and
+excess in men and women – in the absence of large-scale, nationally
+representative data on intra-household food allocation, which are often
+cost prohibitive",Yes,"Women, men",Fortifiable,Sugar,Secondary data,"Bangladesh
+Integrated Household Survey",Intake/usage,Intake,7 day recall;  current fortification standards ( fortificant per gram); Average Requirements; Upper limit; bioavailabilty %; conversion factor for folic acid to folate; AME inputs ,Modelling,% effective coverage women and men based on: HCES: AME. ,Met need,Met need,NA,Not stated,NA,"method
+almost eliminates bias in intakes of commonly consumed foods, t",", though
+does not resolve poor and heteroskedastic agreement between HCES and
+24HR. ",
+115,Harris-Fry,2022,Bangladesh,South Asia,LM,"aims to provide constructive solutions for how we can use
+HCES data to identify foods to fortify and accurately model the coverage
+and potential effects of fortification on micronutrient deficiencies and
+excess in men and women – in the absence of large-scale, nationally
+representative data on intra-household food allocation, which are often
+cost prohibitive",Yes,"Women, men",Fortifiable,Sugar,Secondary data,"Bangladesh
+Integrated Household Survey",Intake/usage,Intake,7 day recall;  current fortification standards ( fortificant per gram); Average Requirements; Upper limit; bioavailabilty %; conversion factor for folic acid to folate; Local intake inputs ,Modelling,% effective coverage women and men based on: HCES: local,Met need,Met need,NA,Not stated,NA,"method
+almost eliminates bias in intakes of commonly consumed foods, t",", though
+does not resolve poor and heteroskedastic agreement between HCES and
+24HR. ",
+116,Gnegne,2023,Madagascar,Sub-Saharan Africa,L,"1) determining the level of knowledge, attitude, and
+practice of iodized salt (iodized salt) at the
+household level, 2) determining the level of
+coverage of adequately iodized salt at the
+household level at the national and sub-national
+(provincial) level in 2020, and 3) determining
+the factors associated with the availability of
+adequately iodized salt at the household level.",Yes,Household,Fortified,Salt,Primary data,Survey,Laboratory,Content,"30-g
+sample of table salt was collected from each
+consenting household during data production",Descriptive statistics,"% households with adequately iodized salt according to the WHO
+definition (iodine content between 15-40 ppm)",Adequately Fortified,Adequately Fortified,NA,Stata,NA,"it provided estimates for all households at
+both the national and subnational (provincial)
+levels, thus filling the representativeness gap of
+the previous estimate, which was conducted in
+2014 only for households with women aged 15-
+49 years [3], 3) it used iodometric titration - the
+gold standard for measuring iodine content - as
+part of the exposure measurement instead of the
+rapid test kits commonly used in national
+surveys such as the Demographics and Health
+Surveys (DHS), 4) it estimated the coverage of
+adequately iodized salt according to the national
+standard (iodine content 15-60ppm) and
+according to the WHO recommendation (iodine
+content 15-40 ","a household adequately supplied with
+iodized salt does not necessarily mean that each
+member of that household is covered. Thus, the
+study did not assess the iodine status of schoolaged children or women of childbearing age as
+part of national surveys to determine population
+iodine status. In addition, the cross-sectional
+nature of this study did not allow causal
+relationships to be established with iodinesufficient salt at the household level.",
+117,Asfaw,2020,Ethiopia,Sub-Saharan Africa,L,"to assess
+the magnitude and predictors of IDD in Dawro zone,
+southwest Ethiopia and provide data for evidence based
+public health intervention.",No,Households,Fortified,Salt,Primary data,Survey,Laboratory,Content,"two teaspoon of salt
+used for cooking",Descriptive statistics,"% households with 0 ppm (no iodine
+in the salt), < 15 ppm (inadequately iodized salt)
+and > 15 ppm (adequately iodized salt)",Adequately Fortified,Adequately Fortified,NA,SPSS,NA,NA,"tested salt samples using iodine rapid test kit which
+shows only the presence or absence of iodine in the salt
+(qualitative). salt samples
+were collected from sub-samples, due to resource shortage. However; the sample size of the sub-samples is still
+fairly sufficient to estimate the prevalence of IDD in the
+study population",Discrepencies between limitations (says rapid test kits) but then methods say lab and present results of amount of iodine in salt. 
+118,Cyriac,2020,India,South Asia,LM,"characterize the coverage of a DFS program implemented through the Public Distribution System (PDS) in Uttar
+Pradesh, India, and understand the drivers of DFS adherence.",No,Households,Fortified,Salt,Primary data,Survey,Intake/usage,Intake,Questionnaire,Descriptive statistics,% of PDS beneficiaries who had heard of and (complete/partial) purchased DFS (Double fortified salt),Vehicle,Fortified Vehicle,NA,Other,SAS,NA," social desirability bias—in either direction—
+for questions regarding PDS purchases",
+119,Fan,2017,China,East Asia & Pacific,UM,To monitor iodized salt consumption and evaluate iodine deficiency status in 2014 in China.,No,Households,Fortified,Salt,Primary data,Survey,Laboratory,Content,"A salt sample weighing 20 grams
+was collected wherever available.",Descriptive statistics,Coverage rate of iodized salt (%),Vehicle,Fortified Vehicle,"During the analysis, externally checked internal Quality Control (QC) solutions covering
+low, medium and high iodine concentration were used and run together with urine
+samples within and between assays. Validation of the results was also done on 10% of
+the total samples, randomly sampled and assessed for reproducibility by different people.",SPSS,NA,NA,NA,
+120,Appiah,2020,Ghana,Sub-Saharan Africa,LM,"Examined the intake of iodized salt after
+years of universal salt iodization and the knowledge on
+iodized salt among households in the Sissala East
+Municipality",No,Households,Fortified,Salt,Primary data,Survey,Rapid test,Content,"small sample of household
+salt was obtained ",Descriptive statistics,% household salts with adequate iodine levels of greater than 15 ppm,Adequately Fortified,Adequately Fortified,NA,SPSS,NA,NA,"Individual’s eyesight variations to detect a
+colour change on tested salt and difficulty in decisionmaking on the borderline situation of <15 and >15 ppm.
+However, the trained nutrition",
+121,Sagalova,2020,,Sub-Saharan Africa,LM,"Considering several
+high-impact intervention outcomes and their individual-level and household-level predictors on a supranational
+level for the entire West and Central African region",No,Children under 5,Fortified,Salt,Secondary data,DHS,Rapid test,Content, household salt sample,Descriptive statistics,% household salts with adequate iodine levels of greater than 15 ppm,Adequately Fortified,Adequately Fortified,NA,Not stated,NA,NA,"Some of the outcome variables (in particular the
+availability of iron and iodine supplementation as
+well as deworming, and to a lesser degree minimum
+dietary diversity) have a substantial number of missing values.",
+121,Sagalova,2020,Cameroon,Sub-Saharan Africa,LM,"Considering several
+high-impact intervention outcomes and their individual-level and household-level predictors on a supranational
+level for the entire West and Central African region",No,Children under 5,Fortified,Salt,Secondary data,DHS,Rapid test,Content, household salt sample,Descriptive statistics,% household salts with adequate iodine levels of greater than 15 ppm,Adequately Fortified,Adequately Fortified,NA,Not stated,NA,NA,"Some of the outcome variables (in particular the
+availability of iron and iodine supplementation as
+well as deworming, and to a lesser degree minimum
+dietary diversity) have a substantial number of missing values.",
+121,Sagalova,2020,Ghana,Sub-Saharan Africa,LM,"Considering several
+high-impact intervention outcomes and their individual-level and household-level predictors on a supranational
+level for the entire West and Central African region",No,Children under 5,Fortified,Salt,Secondary data,DHS,Rapid test,Content, household salt sample,Descriptive statistics,% household salts with adequate iodine levels of greater than 15 ppm,Adequately Fortified,Adequately Fortified,NA,Not stated,NA,NA,"Some of the outcome variables (in particular the
+availability of iron and iodine supplementation as
+well as deworming, and to a lesser degree minimum
+dietary diversity) have a substantial number of missing values.",
+121,Sagalova,2020,Niger,Sub-Saharan Africa,L,"Considering several
+high-impact intervention outcomes and their individual-level and household-level predictors on a supranational
+level for the entire West and Central African region",No,Children under 5,Fortified,Salt,Secondary data,DHS,Rapid test,Content, household salt sample,Descriptive statistics,% household salts with adequate iodine levels of greater than 15 ppm,Adequately Fortified,Adequately Fortified,NA,Not stated,NA,NA,"Some of the outcome variables (in particular the
+availability of iron and iodine supplementation as
+well as deworming, and to a lesser degree minimum
+dietary diversity) have a substantial number of missing values.",
+121,Sagalova,2020,São Tomé and Príncipe,Sub-Saharan Africa,LM,"Considering several
+high-impact intervention outcomes and their individual-level and household-level predictors on a supranational
+level for the entire West and Central African region",No,Children under 5,Fortified,Salt,Secondary data,DHS,Rapid test,Content, household salt sample,Descriptive statistics,% household salts with adequate iodine levels of greater than 15 ppm,Adequately Fortified,Adequately Fortified,NA,Not stated,NA,NA,"Some of the outcome variables (in particular the
+availability of iron and iodine supplementation as
+well as deworming, and to a lesser degree minimum
+dietary diversity) have a substantial number of missing values.",
+121,Sagalova,2020,Gambia,Sub-Saharan Africa,L,"Considering several
+high-impact intervention outcomes and their individual-level and household-level predictors on a supranational
+level for the entire West and Central African region",No,Children under 5,Fortified,Salt,Secondary data,DHS,Rapid test,Content, household salt sample,Descriptive statistics,% household salts with adequate iodine levels of greater than 15 ppm,Adequately Fortified,Adequately Fortified,NA,Not stated,NA,NA,"Some of the outcome variables (in particular the
+availability of iron and iodine supplementation as
+well as deworming, and to a lesser degree minimum
+dietary diversity) have a substantial number of missing values.",
+122,Fiedler a,2015,Bangladesh,South Asia,LM,"In the absence of nationally representative,
+individual dietary assessment data, we use an alternative – household income and
+expenditure survey data – to estimate the potential impact of the introduction of
+vitamin A-fortified vegetable oil in Bangladesh.
+",No,Households,Fortifiable,Edible Oil,Secondary data,"Household
+Income and Expenditure Survey",Intake/usage,Intake,14-day diary of food acquisition and consumption,Inferential statistics,% of population consuming fortifiable vegetable oil,Vehicle,Fortified Vehicle,NA,Not stated,NA,NA," household-based survey to
+estimate the vitamin A intake adequacy of individuals: (i) the
+lack of information about the intra-household distribution of
+foods; (ii) the extent to which the assumption holds that
+foods containing vitamin A are distributed among household
+members in direct proportion to the energy requirements;
+(iii) our use of ‘apparent’ consumption to estimate consumption; (iv) seasonality might affect the types and quantities of foods apparently consumed; and (v) our inability to
+identify the portion of palm- or soya-based vegetable oil that
+is not fortified, which results in overestimation of the
+consumption of fortified oil by 15–20 %",
+123,Catumbela,2025,Angola,Sub-Saharan Africa,LM,"Aims to assess the household level of iodized salt and iodine
+status in women of reproductive age (WRA) in fve
+selected provinces of Angola from diferent ecological
+zones.",No,Households,Fortified,Salt,Primary data,Survey,Laboratory,Content, 25-g sample of salt granulated (either fne or coarse) ,Inferential statistics,"% households with not iodized (< 5.0 ppm), Inadequately iodized (5—14.9
+ppm), Adequately iodized, Excessive iodine (> 40 ppm)",Adequately Fortified,Adequately Fortified,"A portion (3–5 g)
+of the salt was tested on-site for the presence of iodine
+using a Rapid Test Kit (RTK)",SPSS,NA,NA,small sample size,
+124,Adams,2022,Cameroon,Sub-Saharan Africa,LM,"Estimate the need for, and to predict the impacts, cost, and costeffectiveness of alternative micronutrient intervention programs at national and subnational levels over a 10-year planning time horizon",No,Children 6-59 months: and non-breastfed children 6-59 months,Fortified,Edible Oil,Secondary data,HCES 2007 National Household Survey,Intake/usage,Intake and content,"10-day recall
+",Descriptive statistics,"Reach:  % of children aged 6–59 months who consumed or apparently consumed any fortifiable oil in any amount during the recall period. 
+",Vehicle,Fortified Vehicle,NA,Other,MINIMOD-SD Tool ,NA,"food data from HCESs
+often reflect food acquisition or expenditure rather
+than food consumption, which may vary substantially, particularly for food items that may be purchased in bulk (e.g., condiments) and have a long
+shelf-life. Also, quantities of food acquired or purchased are often reported in nonstandard units,
+posing a challenge if conversion factors are unavailable. HCES data are collected at the household level, so estimates of food
+consumption and nutrient intake at the individual
+level depend on assumptions about the intrahousehold distribution of food. Also, FAFH are oftentimes inadequately captured, or not captured at all,
+in the HCES data. In our HCES analysis, we were
+unable to account for FAFH, although FAHF captured in the survey was only ∼3% of reported total
+daily household food expenditures nationally, ranging from ∼2% in the North to ∼4% in the cities
+of Yaoundé and Douala. Another limitation is that
+HCES data do not typically distinguish breastfed
+from nonbreastfed children, so energy and nutrient intake from breastmilk are either unaccounted
+for or must be estimated. Finally, we note that
+the risk of dietary inadequacy, even when measured at the individual level, may not accurately
+reflect the prevalence of deficiency as determined
+by micronutrient biomarkers (e.g., owing to the
+misestimation of micronutrient absorption or the
+effect of infections on micronutrient metabolism)",
+124,Adams,2022,Cameroon,Sub-Saharan Africa,LM,"Estimate the need for, and to predict the impacts, cost, and costeffectiveness of alternative micronutrient intervention programs at national and subnational levels over a 10-year planning time horizon",No,Children 6-59 months: and non-breastfed children 6-59 months,Fortified,Edible Oil,Secondary data,HCES 2007 National Household Survey,Intake/usage,Intake and content,"10-day recall
+
+Demographic data
+
+Food composition tables
+
+Adult Male Equivalent
+
+Food fortification standards",Modelling,"Effective coverage: % of individuals who were both at risk of deficiency owing to inadequate baseline dietary intake and who also received sufficient additional intake from an intervention or multiple interventions to be classified as having sufficient intake (i.e., effective coverage was calculated
+as the percentage point difference in the prevalence of inadequate intake in scenarios with and
+without a given intervention or set of interventions). ",Met need,Met need,NA,Other,MINIMOD-SD Tool ,NA,"food data from HCESs
+often reflect food acquisition or expenditure rather
+than food consumption, which may vary substantially, particularly for food items that may be purchased in bulk (e.g., condiments) and have a long
+shelf-life. Also, quantities of food acquired or purchased are often reported in nonstandard units,
+posing a challenge if conversion factors are unavailable. HCES data are collected at the household level, so estimates of food
+consumption and nutrient intake at the individual
+level depend on assumptions about the intrahousehold distribution of food. Also, FAFH are oftentimes inadequately captured, or not captured at all,
+in the HCES data. In our HCES analysis, we were
+unable to account for FAFH, although FAHF captured in the survey was only ∼3% of reported total
+daily household food expenditures nationally, ranging from ∼2% in the North to ∼4% in the cities
+of Yaoundé and Douala. Another limitation is that
+HCES data do not typically distinguish breastfed
+from nonbreastfed children, so energy and nutrient intake from breastmilk are either unaccounted
+for or must be estimated. Finally, we note that
+the risk of dietary inadequacy, even when measured at the individual level, may not accurately
+reflect the prevalence of deficiency as determined
+by micronutrient biomarkers (e.g., owing to the
+misestimation of micronutrient absorption or the
+effect of infections on micronutrient metabolism)"," assumed that all industrially processed oil, sugar, and wheat flour consumed by households were fortified according to Malawi's 
+
+mandatory national fortification standards.
+"
+124,Adams,2022,Cameroon,Sub-Saharan Africa,LM,"Estimate the need for, and to predict the impacts, cost, and costeffectiveness of alternative micronutrient intervention programs at national and subnational levels over a 10-year planning time horizon",No,Children 6-59 months: and non-breastfed children 6-59 months,Fortified,Edible Oil,Secondary data,HCES 2007 National Household Survey,Intake/usage,Intake and content,"10-day recall
+",Descriptive statistics,"Reach:  % of children aged 6–59 months who consumed or apparently consumed any fortifiable oil in any amount during the recall period. 
+",Vehicle,Fortified Vehicle,NA,Other,MINIMOD-SD Tool ,NA,"food data from HCESs
+often reflect food acquisition or expenditure rather
+than food consumption, which may vary substantially, particularly for food items that may be purchased in bulk (e.g., condiments) and have a long
+shelf-life. Also, quantities of food acquired or purchased are often reported in nonstandard units,
+posing a challenge if conversion factors are unavailable. HCES data are collected at the household level, so estimates of food
+consumption and nutrient intake at the individual
+level depend on assumptions about the intrahousehold distribution of food. Also, FAFH are oftentimes inadequately captured, or not captured at all,
+in the HCES data. In our HCES analysis, we were
+unable to account for FAFH, although FAHF captured in the survey was only ∼3% of reported total
+daily household food expenditures nationally, ranging from ∼2% in the North to ∼4% in the cities
+of Yaoundé and Douala. Another limitation is that
+HCES data do not typically distinguish breastfed
+from nonbreastfed children, so energy and nutrient intake from breastmilk are either unaccounted
+for or must be estimated. Finally, we note that
+the risk of dietary inadequacy, even when measured at the individual level, may not accurately
+reflect the prevalence of deficiency as determined
+by micronutrient biomarkers (e.g., owing to the
+misestimation of micronutrient absorption or the
+effect of infections on micronutrient metabolism)",
+124,Adams,2022,Cameroon,Sub-Saharan Africa,LM,"Estimate the need for, and to predict the impacts, cost, and costeffectiveness of alternative micronutrient intervention programs at national and subnational levels over a 10-year planning time horizon",No,Children 6-59 months: and non-breastfed children 6-59 months,Fortified,Edible Oil,Secondary data,HCES 2007 National Household Survey,Intake/usage,Intake and content,"10-day recall
+
+Demographic data
+
+Food composition tables
+
+Adult Male Equivalent
+
+Food fortification standards",Modelling,"Effective coverage: % of individuals who were both at risk of deficiency owing to inadequate baseline dietary intake and who also received sufficient additional intake from an intervention or multiple interventions to be classified as having sufficient intake (i.e., effective coverage was calculated
+as the percentage point difference in the prevalence of inadequate intake in scenarios with and
+without a given intervention or set of interventions). ",Met need,Met need,NA,Other,MINIMOD-SD Tool ,NA,"food data from HCESs
+often reflect food acquisition or expenditure rather
+than food consumption, which may vary substantially, particularly for food items that may be purchased in bulk (e.g., condiments) and have a long
+shelf-life. Also, quantities of food acquired or purchased are often reported in nonstandard units,
+posing a challenge if conversion factors are unavailable. HCES data are collected at the household level, so estimates of food
+consumption and nutrient intake at the individual
+level depend on assumptions about the intrahousehold distribution of food. Also, FAFH are oftentimes inadequately captured, or not captured at all,
+in the HCES data. In our HCES analysis, we were
+unable to account for FAFH, although FAHF captured in the survey was only ∼3% of reported total
+daily household food expenditures nationally, ranging from ∼2% in the North to ∼4% in the cities
+of Yaoundé and Douala. Another limitation is that
+HCES data do not typically distinguish breastfed
+from nonbreastfed children, so energy and nutrient intake from breastmilk are either unaccounted
+for or must be estimated. Finally, we note that
+the risk of dietary inadequacy, even when measured at the individual level, may not accurately
+reflect the prevalence of deficiency as determined
+by micronutrient biomarkers (e.g., owing to the
+misestimation of micronutrient absorption or the
+effect of infections on micronutrient metabolism)",
+124,Adams,2022,Cameroon,Sub-Saharan Africa,LM,"Estimate the need for, and to predict the impacts, cost, and costeffectiveness of alternative micronutrient intervention programs at national and subnational levels over a 10-year planning time horizon",No,Children 6-59 months: and non-breastfed children 6-59 months; and WRA,Fortifiable,Bouillon cubes,Secondary data,HCES 2007 National Household Survey,Intake/usage,Intake and content,"10-day recall
+",Descriptive statistics,"Reach:  % of children aged 6–59 months who consumed or apparently consumed any fortifiable oil in any amount during the recall period. 
+",Vehicle,Fortified Vehicle,NA,Other,MINIMOD-SD Tool ,NA,"food data from HCESs
+often reflect food acquisition or expenditure rather
+than food consumption, which may vary substantially, particularly for food items that may be purchased in bulk (e.g., condiments) and have a long
+shelf-life. Also, quantities of food acquired or purchased are often reported in nonstandard units,
+posing a challenge if conversion factors are unavailable. HCES data are collected at the household level, so estimates of food
+consumption and nutrient intake at the individual
+level depend on assumptions about the intrahousehold distribution of food. Also, FAFH are oftentimes inadequately captured, or not captured at all,
+in the HCES data. In our HCES analysis, we were
+unable to account for FAFH, although FAHF captured in the survey was only ∼3% of reported total
+daily household food expenditures nationally, ranging from ∼2% in the North to ∼4% in the cities
+of Yaoundé and Douala. Another limitation is that
+HCES data do not typically distinguish breastfed
+from nonbreastfed children, so energy and nutrient intake from breastmilk are either unaccounted
+for or must be estimated. Finally, we note that
+the risk of dietary inadequacy, even when measured at the individual level, may not accurately
+reflect the prevalence of deficiency as determined
+by micronutrient biomarkers (e.g., owing to the
+misestimation of micronutrient absorption or the
+effect of infections on micronutrient metabolism)",
+124,Adams,2022,Cameroon,Sub-Saharan Africa,LM,"Estimate the need for, and to predict the impacts, cost, and costeffectiveness of alternative micronutrient intervention programs at national and subnational levels over a 10-year planning time horizon",No,Children 6-59 months: and non-breastfed children 6-59 months; and WRA,Fortifiable,Bouillon cubes,Secondary data,HCES 2007 National Household Survey,Intake/usage,Intake and content,"10-day recall
+
+Demographic data
+
+Food composition tables
+
+Adult Male Equivalent
+
+",Modelling,"Effective coverage: % of individuals who were both at risk of deficiency owing to inadequate baseline dietary intake and who also received sufficient additional intake from an intervention or multiple interventions to be classified as having sufficient intake (i.e., effective coverage was calculated
+as the percentage point difference in the prevalence of inadequate intake in scenarios with and
+without a given intervention or set of interventions). ",Met need,Met need,NA,Other,MINIMOD-SD Tool ,NA,"food data from HCESs
+often reflect food acquisition or expenditure rather
+than food consumption, which may vary substantially, particularly for food items that may be purchased in bulk (e.g., condiments) and have a long
+shelf-life. Also, quantities of food acquired or purchased are often reported in nonstandard units,
+posing a challenge if conversion factors are unavailable. HCES data are collected at the household level, so estimates of food
+consumption and nutrient intake at the individual
+level depend on assumptions about the intrahousehold distribution of food. Also, FAFH are oftentimes inadequately captured, or not captured at all,
+in the HCES data. In our HCES analysis, we were
+unable to account for FAFH, although FAHF captured in the survey was only ∼3% of reported total
+daily household food expenditures nationally, ranging from ∼2% in the North to ∼4% in the cities
+of Yaoundé and Douala. Another limitation is that
+HCES data do not typically distinguish breastfed
+from nonbreastfed children, so energy and nutrient intake from breastmilk are either unaccounted
+for or must be estimated. Finally, we note that
+the risk of dietary inadequacy, even when measured at the individual level, may not accurately
+reflect the prevalence of deficiency as determined
+by micronutrient biomarkers (e.g., owing to the
+misestimation of micronutrient absorption or the
+effect of infections on micronutrient metabolism)",
+124,Adams,2022,Cameroon,Sub-Saharan Africa,LM,"Estimate the need for, and to predict the impacts, cost, and costeffectiveness of alternative micronutrient intervention programs at national and subnational levels over a 10-year planning time horizon",No,Children 6-59 months: and non-breastfed children 6-59 months,Fortified,Edible Oil,Secondary data,24 HR Dietary intake survey 2009,Intake/usage,Intake and content,"24-hour recall
+
+",Modelling,"Reach:  % of children aged 6–59 months who consumed or apparently consumed any fortifiable oil in any amount during the recall period. 
+",Vehicle,Fortified Vehicle,NA,Other,Full MINIMOD Tool ,NA,"food data from HCESs
+often reflect food acquisition or expenditure rather
+than food consumption, which may vary substantially, particularly for food items that may be purchased in bulk (e.g., condiments) and have a long
+shelf-life. Also, quantities of food acquired or purchased are often reported in nonstandard units,
+posing a challenge if conversion factors are unavailable. HCES data are collected at the household level, so estimates of food
+consumption and nutrient intake at the individual
+level depend on assumptions about the intrahousehold distribution of food. Also, FAFH are oftentimes inadequately captured, or not captured at all,
+in the HCES data. In our HCES analysis, we were
+unable to account for FAFH, although FAHF captured in the survey was only ∼3% of reported total
+daily household food expenditures nationally, ranging from ∼2% in the North to ∼4% in the cities
+of Yaoundé and Douala. Another limitation is that
+HCES data do not typically distinguish breastfed
+from nonbreastfed children, so energy and nutrient intake from breastmilk are either unaccounted
+for or must be estimated. Finally, we note that
+the risk of dietary inadequacy, even when measured at the individual level, may not accurately
+reflect the prevalence of deficiency as determined
+by micronutrient biomarkers (e.g., owing to the
+misestimation of micronutrient absorption or the
+effect of infections on micronutrient metabolism)",
+124,Adams,2022,Cameroon,Sub-Saharan Africa,LM,"Estimate the need for, and to predict the impacts, cost, and costeffectiveness of alternative micronutrient intervention programs at national and subnational levels over a 10-year planning time horizon",No,Children 6-59 months: and non-breastfed children 6-59 months,Fortified,Edible Oil,Secondary data,24 HR Dietary intake survey 2009,Intake/usage,Intake and content,"24-hour recall
+
+Demographic data
+
+Food composition tables
+
+Adult Male Equivalent
+
+Food fortification standards",Modelling,"Effective coverage: % of individuals who were both at risk of deficiency owing to inadequate baseline dietary intake and who also received sufficient additional intake from an intervention or multiple interventions to be classified as having sufficient intake (i.e., effective coverage was calculated
+as the percentage point difference in the prevalence of inadequate intake in scenarios with and
+without a given intervention or set of interventions). ",Met need,Met need,NA,Other,Full MINIMOD Tool ,NA,"food data from HCESs
+often reflect food acquisition or expenditure rather
+than food consumption, which may vary substantially, particularly for food items that may be purchased in bulk (e.g., condiments) and have a long
+shelf-life. Also, quantities of food acquired or purchased are often reported in nonstandard units,
+posing a challenge if conversion factors are unavailable. HCES data are collected at the household level, so estimates of food
+consumption and nutrient intake at the individual
+level depend on assumptions about the intrahousehold distribution of food. Also, FAFH are oftentimes inadequately captured, or not captured at all,
+in the HCES data. In our HCES analysis, we were
+unable to account for FAFH, although FAHF captured in the survey was only ∼3% of reported total
+daily household food expenditures nationally, ranging from ∼2% in the North to ∼4% in the cities
+of Yaoundé and Douala. Another limitation is that
+HCES data do not typically distinguish breastfed
+from nonbreastfed children, so energy and nutrient intake from breastmilk are either unaccounted
+for or must be estimated. Finally, we note that
+the risk of dietary inadequacy, even when measured at the individual level, may not accurately
+reflect the prevalence of deficiency as determined
+by micronutrient biomarkers (e.g., owing to the
+misestimation of micronutrient absorption or the
+effect of infections on micronutrient metabolism)",
+124,Adams,2022,Cameroon,Sub-Saharan Africa,LM,"Estimate the need for, and to predict the impacts, cost, and costeffectiveness of alternative micronutrient intervention programs at national and subnational levels over a 10-year planning time horizon",No,Children 6-59 months: and non-breastfed children 6-59 months; and WRA,Fortified,Wheat flour,Secondary data,24 HR Dietary intake survey 2009,Intake/usage,Intake and content,"24-hour recall
+
+",Modelling,"Reach:  % of children aged 6–59 months who consumed or apparently consumed any fortifiable oil in any amount during the recall period. 
+",Vehicle,Fortified Vehicle,NA,Other,Full MINIMOD Tool ,NA,"food data from HCESs
+often reflect food acquisition or expenditure rather
+than food consumption, which may vary substantially, particularly for food items that may be purchased in bulk (e.g., condiments) and have a long
+shelf-life. Also, quantities of food acquired or purchased are often reported in nonstandard units,
+posing a challenge if conversion factors are unavailable. HCES data are collected at the household level, so estimates of food
+consumption and nutrient intake at the individual
+level depend on assumptions about the intrahousehold distribution of food. Also, FAFH are oftentimes inadequately captured, or not captured at all,
+in the HCES data. In our HCES analysis, we were
+unable to account for FAFH, although FAHF captured in the survey was only ∼3% of reported total
+daily household food expenditures nationally, ranging from ∼2% in the North to ∼4% in the cities
+of Yaoundé and Douala. Another limitation is that
+HCES data do not typically distinguish breastfed
+from nonbreastfed children, so energy and nutrient intake from breastmilk are either unaccounted
+for or must be estimated. Finally, we note that
+the risk of dietary inadequacy, even when measured at the individual level, may not accurately
+reflect the prevalence of deficiency as determined
+by micronutrient biomarkers (e.g., owing to the
+misestimation of micronutrient absorption or the
+effect of infections on micronutrient metabolism)",
+124,Adams,2022,Cameroon,Sub-Saharan Africa,LM,"Estimate the need for, and to predict the impacts, cost, and costeffectiveness of alternative micronutrient intervention programs at national and subnational levels over a 10-year planning time horizon",No,Children 6-59 months: and non-breastfed children 6-59 months; and WRA,Fortified,Wheat flour,Secondary data,24 HR Dietary intake survey 2009,Intake/usage,Intake and content,"24-hour recall
+
+Demographic data
+
+Food composition tables
+
+Adult Male Equivalent
+
+Food fortification standards",Modelling,"Effective coverage: % of individuals who were both at risk of deficiency owing to inadequate baseline dietary intake and who also received sufficient additional intake from an intervention or multiple interventions to be classified as having sufficient intake (i.e., effective coverage was calculated
+as the percentage point difference in the prevalence of inadequate intake in scenarios with and
+without a given intervention or set of interventions). ",Met need,Met need,NA,Other,Full MINIMOD Tool ,NA,"food data from HCESs
+often reflect food acquisition or expenditure rather
+than food consumption, which may vary substantially, particularly for food items that may be purchased in bulk (e.g., condiments) and have a long
+shelf-life. Also, quantities of food acquired or purchased are often reported in nonstandard units,
+posing a challenge if conversion factors are unavailable. HCES data are collected at the household level, so estimates of food
+consumption and nutrient intake at the individual
+level depend on assumptions about the intrahousehold distribution of food. Also, FAFH are oftentimes inadequately captured, or not captured at all,
+in the HCES data. In our HCES analysis, we were
+unable to account for FAFH, although FAHF captured in the survey was only ∼3% of reported total
+daily household food expenditures nationally, ranging from ∼2% in the North to ∼4% in the cities
+of Yaoundé and Douala. Another limitation is that
+HCES data do not typically distinguish breastfed
+from nonbreastfed children, so energy and nutrient intake from breastmilk are either unaccounted
+for or must be estimated. Finally, we note that
+the risk of dietary inadequacy, even when measured at the individual level, may not accurately
+reflect the prevalence of deficiency as determined
+by micronutrient biomarkers (e.g., owing to the
+misestimation of micronutrient absorption or the
+effect of infections on micronutrient metabolism)",
+124,Adams,2022,Cameroon,Sub-Saharan Africa,LM,"Estimate the need for, and to predict the impacts, cost, and costeffectiveness of alternative micronutrient intervention programs at national and subnational levels over a 10-year planning time horizon",No,Children 6-59 months: and non-breastfed children 6-59 months; and WRA,Fortifiable,Bouillon cubes,Secondary data,24 HR Dietary intake survey 2009,Intake/usage,Intake and content,"24-hour recall
+
+",Modelling,"Reach:  % of children aged 6–59 months who consumed or apparently consumed any fortifiable oil in any amount during the recall period. 
+",Vehicle,Fortifiable Vehicle ,NA,Other,Full MINIMOD Tool ,NA,"food data from HCESs
+often reflect food acquisition or expenditure rather
+than food consumption, which may vary substantially, particularly for food items that may be purchased in bulk (e.g., condiments) and have a long
+shelf-life. Also, quantities of food acquired or purchased are often reported in nonstandard units,
+posing a challenge if conversion factors are unavailable. HCES data are collected at the household level, so estimates of food
+consumption and nutrient intake at the individual
+level depend on assumptions about the intrahousehold distribution of food. Also, FAFH are oftentimes inadequately captured, or not captured at all,
+in the HCES data. In our HCES analysis, we were
+unable to account for FAFH, although FAHF captured in the survey was only ∼3% of reported total
+daily household food expenditures nationally, ranging from ∼2% in the North to ∼4% in the cities
+of Yaoundé and Douala. Another limitation is that
+HCES data do not typically distinguish breastfed
+from nonbreastfed children, so energy and nutrient intake from breastmilk are either unaccounted
+for or must be estimated. Finally, we note that
+the risk of dietary inadequacy, even when measured at the individual level, may not accurately
+reflect the prevalence of deficiency as determined
+by micronutrient biomarkers (e.g., owing to the
+misestimation of micronutrient absorption or the
+effect of infections on micronutrient metabolism)",
+124,Adams,2022,Cameroon,Sub-Saharan Africa,LM,"Estimate the need for, and to predict the impacts, cost, and costeffectiveness of alternative micronutrient intervention programs at national and subnational levels over a 10-year planning time horizon",No,Children 6-59 months: and non-breastfed children 6-59 months; and WRA,Fortifiable,Bouillon cubes,Secondary data,24 HR Dietary intake survey 2009,Intake/usage,Intake and content,"24-hour recall
+
+Demographic data
+
+Food composition tables
+
+Adult Male Equivalent",Modelling,"Effective coverage: % of individuals who were both at risk of deficiency owing to inadequate baseline dietary intake and who also received sufficient additional intake from an intervention or multiple interventions to be classified as having sufficient intake (i.e., effective coverage was calculated
+as the percentage point difference in the prevalence of inadequate intake in scenarios with and
+without a given intervention or set of interventions). ",Met need,Met need,NA,Other,Full MINIMOD Tool ,NA,"food data from HCESs
+often reflect food acquisition or expenditure rather
+than food consumption, which may vary substantially, particularly for food items that may be purchased in bulk (e.g., condiments) and have a long
+shelf-life. Also, quantities of food acquired or purchased are often reported in nonstandard units,
+posing a challenge if conversion factors are unavailable. HCES data are collected at the household level, so estimates of food
+consumption and nutrient intake at the individual
+level depend on assumptions about the intrahousehold distribution of food. Also, FAFH are oftentimes inadequately captured, or not captured at all,
+in the HCES data. In our HCES analysis, we were
+unable to account for FAFH, although FAHF captured in the survey was only ∼3% of reported total
+daily household food expenditures nationally, ranging from ∼2% in the North to ∼4% in the cities
+of Yaoundé and Douala. Another limitation is that
+HCES data do not typically distinguish breastfed
+from nonbreastfed children, so energy and nutrient intake from breastmilk are either unaccounted
+for or must be estimated. Finally, we note that
+the risk of dietary inadequacy, even when measured at the individual level, may not accurately
+reflect the prevalence of deficiency as determined
+by micronutrient biomarkers (e.g., owing to the
+misestimation of micronutrient absorption or the
+effect of infections on micronutrient metabolism)",
+125,Raghavan,2019,Bangladesh,South Asia,LM,"Assess the coverage of oil among households and explore the association with potential risk factors, specifically strata, age range
+and poverty",Yes,Households,Fortifiable,Edible Oil,Primary data,Survey,Expenditure,Intake,"Questionnaire on estimates
+of quantity of oil purchased
+
+
+
+",Inferential statistics,"Contact coverage: % of all households that has coverage (i.e. the proportion of households using edible oil). This estimates overall program coverage. 
+
+",Vehicle,Fortifiable Vehicle ,NA,Stata,NA,"Large, nationally representative, stratified survey, which allowed for informative subgroup analyses to determine the likely impact of vitamin A fortified oil intervention among
+various socio-demographic groups in Bangladesh. An added advantage is that the study used
+standardized and validated indicators that were used to assess the need and risk. The results
+presented here provide an indirect but useful method for estimating the potential contribution
+to dietary vitamin A intake from implementation of edible oil fortification in Bangladesh.","no distinction was made between branded and
+unbranded oil. Data suggests that loosely packaged oil (likely unbranded) makeup 75% of the
+edible oil market share and in this modeling exercise it was assumed that both loosely packaged and bottled soybean and palm oils will comply to fortification [8]. Second, possible vitamin A variable losses during storage at the retail level were not accounted for and this could
+have resulted in measurement error than a systematic bias [27]. Third, the households consuming non-fortifiable edible oil could still be purchasing some amounts of fortifiable oil (soybean and palm oil), however, this study only captured main oil purchased, a majority of the
+times. Fourth, data collected for this survey is self-reported household level edible oil purchase
+data. While respondents may have accurately recalled whether they purchased edible oil or
+not, the quantity purchased may have been less precise. Fifth, edible oil estimates were calculated based on HCES approach in which assumptions were made about the intra-household
+food distributions. Further, the validity of AME approach is still being established. Thus, this
+approach may be less accurate than other methods such as 24-hour recall; however, evidence
+suggests that it is sensitive to distinguish consumption patterns among population strata [22].
+Sixth, vitamin A intake calculated in this study is based on statistical modeling with notable
+assumptions and a lack of accounting for measurement error in the models. this study estimated potential vitamin A intake from
+oil fortification and the amount of vitamin A from supplementation, although important, was
+not accounted for. Thus, lack of coverage data for all vitamin A interventions in Bangladesh
+may limit the understanding of the potential impact of nation-wide oil fortification efforts",Author notes as fortifiable but fortification is mandatory. 
+125,Raghavan,2019,Bangladesh,South Asia,LM,"Assess the coverage of oil among households and explore the association with potential risk factors, specifically strata, age range
+and poverty",Yes,Households,Fortifiable,Edible Oil,Primary data,Survey,Expenditure,Intake and content,"Questionnaire on estimates
+of quantity of oil purchased
+
+Adult Male Equivalent
+
+Estimated loss of vitamin A
+
+Bangladesh oil fortification standards
+
+Estimated Average Requirement
+
+",Modelling,"Met need coverage: %of households considered as vulnerable that has coverage (i.e. the proportion of vulnerable households that are using fortifiable edible oil). This
+estimates how well the program addresses vulnerability.
+",Met need,Met need,NA,Stata,NA,"Large, nationally representative, stratified survey, which allowed for informative subgroup analyses to determine the likely impact of vitamin A fortified oil intervention among
+various socio-demographic groups in Bangladesh. An added advantage is that the study used
+standardized and validated indicators that were used to assess the need and risk. The results
+presented here provide an indirect but useful method for estimating the potential contribution
+to dietary vitamin A intake from implementation of edible oil fortification in Bangladesh.","no distinction was made between branded and
+unbranded oil. Data suggests that loosely packaged oil (likely unbranded) makeup 75% of the
+edible oil market share and in this modeling exercise it was assumed that both loosely packaged and bottled soybean and palm oils will comply to fortification [8]. Second, possible vitamin A variable losses during storage at the retail level were not accounted for and this could
+have resulted in measurement error than a systematic bias [27]. Third, the households consuming non-fortifiable edible oil could still be purchasing some amounts of fortifiable oil (soybean and palm oil), however, this study only captured main oil purchased, a majority of the
+times. Fourth, data collected for this survey is self-reported household level edible oil purchase
+data. While respondents may have accurately recalled whether they purchased edible oil or
+not, the quantity purchased may have been less precise. Fifth, edible oil estimates were calculated based on HCES approach in which assumptions were made about the intra-household
+food distributions. Further, the validity of AME approach is still being established. Thus, this
+approach may be less accurate than other methods such as 24-hour recall; however, evidence
+suggests that it is sensitive to distinguish consumption patterns among population strata [22].
+Sixth, vitamin A intake calculated in this study is based on statistical modeling with notable
+assumptions and a lack of accounting for measurement error in the models. this study estimated potential vitamin A intake from
+oil fortification and the amount of vitamin A from supplementation, although important, was
+not accounted for. Thus, lack of coverage data for all vitamin A interventions in Bangladesh
+may limit the understanding of the potential impact of nation-wide oil fortification efforts",
+126,Engle-Stone,2024,Cameroon,Sub-Saharan Africa,LM,"Provide information on bouillon consumption
+and the potential impacts of bouillon fortification on dietary
+micronutrient adequacy to inform future discussions around
+bouillon fortification programs.",No,Women of reproductive age; children 5-59 months,Fortifiable,Bouillon cubes,Secondary data,Cameroon National Micronutrient Survey 2009,Intake/usage,Intake,24-hour recall,Inferential statistics,% consuming (or acquiring) fortifiable food (bouillon cubes),Vehicle,Fortifiable Vehicle ,NA,Other,SAS,"HCES data have the
+advantages of being available for most countries, nationally
+representative, and having large sample sizes","intrahousehold distribution remains a fundamental limitation
+for quantifying nutrient intakes for target groups of interest [29].
+Other limitations of HCES for estimating dietary intake include
+incomplete food lists and inadequate accounting of food produced at home and/or food consumed away from home.",
+126,Engle-Stone,2024,Cameroon,Sub-Saharan Africa,LM,"Provide information on bouillon consumption
+and the potential impacts of bouillon fortification on dietary
+micronutrient adequacy to inform future discussions around
+bouillon fortification programs.",No,Women of reproductive age; children 5-59 months; adult men,Fortifiable,Bouillon cubes,Secondary data,"HCES: Cameroonian Household
+Survey (Troisieme Enqu^ete Camerounaise aupres des Menages,
+ECAM3) 2007",Expenditure,Intake,10-day recall,Inferential statistics,% consuming (or acquiring) fortifiable food (bouillon cubes),Vehicle,Fortifiable Vehicle ,NA,Other,SAS,"HCES data have the
+advantages of being available for most countries, nationally
+representative, and having large sample sizes","intrahousehold distribution remains a fundamental limitation
+for quantifying nutrient intakes for target groups of interest [29].
+Other limitations of HCES for estimating dietary intake include
+incomplete food lists and inadequate accounting of food produced at home and/or food consumed away from home.",
+126,Engle-Stone,2024,Haiti,Latin America & Caribbean,LM,"Provide information on bouillon consumption
+and the potential impacts of bouillon fortification on dietary
+micronutrient adequacy to inform future discussions around
+bouillon fortification programs.",No,Women of reproductive age; children 5-59 months; adult men,Fortifiable,Bouillon cubes,Secondary data," 2012 National Household
+Living Conditions Survey ",Intake/usage,Intake,7-day,Inferential statistics,% consuming (or acquiring) fortifiable food (bouillon cubes),Vehicle,Fortifiable Vehicle ,NA,Other,SAS,"HCES data have the
+advantages of being available for most countries, nationally
+representative, and having large sample sizes","intrahousehold distribution remains a fundamental limitation
+for quantifying nutrient intakes for target groups of interest [29].
+Other limitations of HCES for estimating dietary intake include
+incomplete food lists and inadequate accounting of food produced at home and/or food consumed away from home.",
+126,Engle-Stone,2024,Ghana,Sub-Saharan Africa,LM,"Provide information on bouillon consumption
+and the potential impacts of bouillon fortification on dietary
+micronutrient adequacy to inform future discussions around
+bouillon fortification programs.",No,Women of reproductive age; children 5-59 months; adult men,Fortifiable,Bouillon cubes,Secondary data, Ghana Living Standards Survey  2016-2017,Expenditure,Intake,18-day recall,Inferential statistics,% consuming (or acquiring) fortifiable food (bouillon cubes),Vehicle,Fortifiable Vehicle ,NA,Other,SAS,"HCES data have the
+advantages of being available for most countries, nationally
+representative, and having large sample sizes","intrahousehold distribution remains a fundamental limitation
+for quantifying nutrient intakes for target groups of interest [29].
+Other limitations of HCES for estimating dietary intake include
+incomplete food lists and inadequate accounting of food produced at home and/or food consumed away from home.",
+127,Adams,2025,Nigeria,Sub-Saharan Africa,LM,"aimed to pilot a methodology using existing diet, market, and diet cost data and assess its implementation feasibility
+and usefulness for LSFF decision making.",No,Households,Fortified,Edible Oil,Secondary data,2018–2019 Nigeria Living Standards Survey,Intake/usage,Intake,7-day recall,Descriptive statistics,% household reporting any consumption of food vehicle (or processed food containing food vehicle) ,Vehicle,Fortified Vehicle,NA,Other,SAS,"HCES data have the
+advantages of being available for most countries, nationally
+representative, and having large sample sizes","intrahousehold distribution remains a fundamental limitation
+for quantifying nutrient intakes for target groups of interest [29].
+Other limitations of HCES for estimating dietary intake include
+incomplete food lists and inadequate accounting of food produced at home and/or food consumed away from home.",
+127,Adams,2025,Nigeria,Sub-Saharan Africa,LM,"aimed to pilot a methodology using existing diet, market, and diet cost data and assess its implementation feasibility
+and usefulness for LSFF decision making.",No,Households,Fortified,Sugar,Secondary data,2018–2019 Nigeria Living Standards Survey,Intake/usage,Intake,7-day recall,Descriptive statistics,% household reporting any consumption of food vehicle (or processed food containing food vehicle) ,Vehicle,Fortified Vehicle,NA,Other,SAS,"HCES data have the
+advantages of being available for most countries, nationally
+representative, and having large sample sizes","intrahousehold distribution remains a fundamental limitation
+for quantifying nutrient intakes for target groups of interest [29].
+Other limitations of HCES for estimating dietary intake include
+incomplete food lists and inadequate accounting of food produced at home and/or food consumed away from home.",
+127,Adams,2025,Nigeria,Sub-Saharan Africa,LM,"aimed to pilot a methodology using existing diet, market, and diet cost data and assess its implementation feasibility
+and usefulness for LSFF decision making.",No,Households,Fortified,Wheat flour,Secondary data,2018–2019 Nigeria Living Standards Survey,Intake/usage,Intake,7-day recall,Descriptive statistics,% household reporting any consumption of food vehicle (or processed food containing food vehicle) ,Vehicle,Fortified Vehicle,NA,Other,SAS,"HCES data have the
+advantages of being available for most countries, nationally
+representative, and having large sample sizes","intrahousehold distribution remains a fundamental limitation
+for quantifying nutrient intakes for target groups of interest [29].
+Other limitations of HCES for estimating dietary intake include
+incomplete food lists and inadequate accounting of food produced at home and/or food consumed away from home.",
+127,Adams,2025,Nigeria,Sub-Saharan Africa,LM,"aimed to pilot a methodology using existing diet, market, and diet cost data and assess its implementation feasibility
+and usefulness for LSFF decision making.",No,Households,Fortified,Maize,Secondary data,2018–2019 Nigeria Living Standards Survey,Intake/usage,Intake,7-day recall,Descriptive statistics,% household reporting any consumption of food vehicle (or processed food containing food vehicle) ,Vehicle,Fortified Vehicle,NA,Other,SAS,"HCES data have the
+advantages of being available for most countries, nationally
+representative, and having large sample sizes","intrahousehold distribution remains a fundamental limitation
+for quantifying nutrient intakes for target groups of interest [29].
+Other limitations of HCES for estimating dietary intake include
+incomplete food lists and inadequate accounting of food produced at home and/or food consumed away from home.",
+127,Adams,2025,Nigeria,Sub-Saharan Africa,LM,"aimed to pilot a methodology using existing diet, market, and diet cost data and assess its implementation feasibility
+and usefulness for LSFF decision making.",No,Households,Fortifiable,Rice,Secondary data,2018–2019 Nigeria Living Standards Survey,Intake/usage,Intake,7-day recall,Descriptive statistics,% household reporting any consumption of food vehicle (or processed food containing food vehicle) ,Vehicle,Fortifiable Vehicle ,NA,Other,SAS,"HCES data have the
+advantages of being available for most countries, nationally
+representative, and having large sample sizes","intrahousehold distribution remains a fundamental limitation
+for quantifying nutrient intakes for target groups of interest [29].
+Other limitations of HCES for estimating dietary intake include
+incomplete food lists and inadequate accounting of food produced at home and/or food consumed away from home.",
+127,Adams,2025,Zambia,Sub-Saharan Africa,LM,"aimed to pilot a methodology using existing diet, market, and diet cost data and assess its implementation feasibility
+and usefulness for LSFF decision making.",No,Households,Fortifiable,Edible Oil,Secondary data,2015 Zambia Living Conditions Monitoring Survey,Expenditure,Intake,4-week recall,Descriptive statistics,% household reporting any consumption of food vehicle (or processed food containing food vehicle) ,Vehicle,Fortifiable Vehicle ,NA,Other,SAS,"HCES data have the
+advantages of being available for most countries, nationally
+representative, and having large sample sizes","intrahousehold distribution remains a fundamental limitation
+for quantifying nutrient intakes for target groups of interest [29].
+Other limitations of HCES for estimating dietary intake include
+incomplete food lists and inadequate accounting of food produced at home and/or food consumed away from home.",
+127,Adams,2025,Zambia,Sub-Saharan Africa,LM,"aimed to pilot a methodology using existing diet, market, and diet cost data and assess its implementation feasibility
+and usefulness for LSFF decision making.",No,Households,Fortified,Sugar,Secondary data,2015 Zambia Living Conditions Monitoring Survey,Expenditure,Intake,4-week recall,Descriptive statistics,% household reporting any consumption of food vehicle (or processed food containing food vehicle) ,Vehicle,Fortified Vehicle,NA,Other,SAS,"HCES data have the
+advantages of being available for most countries, nationally
+representative, and having large sample sizes","intrahousehold distribution remains a fundamental limitation
+for quantifying nutrient intakes for target groups of interest [29].
+Other limitations of HCES for estimating dietary intake include
+incomplete food lists and inadequate accounting of food produced at home and/or food consumed away from home.",
+127,Adams,2025,Zambia,Sub-Saharan Africa,LM,"aimed to pilot a methodology using existing diet, market, and diet cost data and assess its implementation feasibility
+and usefulness for LSFF decision making.",No,Households,Fortified,Wheat flour,Secondary data,2015 Zambia Living Conditions Monitoring Survey,Expenditure,Intake,4-week recall,Descriptive statistics,% household reporting any consumption of food vehicle (or processed food containing food vehicle) ,Vehicle,Fortified Vehicle,NA,Other,SAS,"HCES data have the
+advantages of being available for most countries, nationally
+representative, and having large sample sizes","intrahousehold distribution remains a fundamental limitation
+for quantifying nutrient intakes for target groups of interest [29].
+Other limitations of HCES for estimating dietary intake include
+incomplete food lists and inadequate accounting of food produced at home and/or food consumed away from home.",
+127,Adams,2025,Zambia,Sub-Saharan Africa,LM,"aimed to pilot a methodology using existing diet, market, and diet cost data and assess its implementation feasibility
+and usefulness for LSFF decision making.",No,Households,Fortified,Maize,Secondary data,2015 Zambia Living Conditions Monitoring Survey,Expenditure,Intake,4-week recall,Descriptive statistics,% household reporting any consumption of food vehicle (or processed food containing food vehicle) ,Vehicle,Fortified Vehicle,NA,Other,SAS,"HCES data have the
+advantages of being available for most countries, nationally
+representative, and having large sample sizes","intrahousehold distribution remains a fundamental limitation
+for quantifying nutrient intakes for target groups of interest [29].
+Other limitations of HCES for estimating dietary intake include
+incomplete food lists and inadequate accounting of food produced at home and/or food consumed away from home.",
+127,Adams,2025,Zambia,Sub-Saharan Africa,LM,"aimed to pilot a methodology using existing diet, market, and diet cost data and assess its implementation feasibility
+and usefulness for LSFF decision making.",No,Households,Fortifiable,Rice,Secondary data,2015 Zambia Living Conditions Monitoring Survey,Expenditure,Intake,4-week recall,Descriptive statistics,% household reporting any consumption of food vehicle (or processed food containing food vehicle) ,Vehicle,Fortifiable Vehicle ,NA,Other,SAS,"HCES data have the
+advantages of being available for most countries, nationally
+representative, and having large sample sizes","intrahousehold distribution remains a fundamental limitation
+for quantifying nutrient intakes for target groups of interest [29].
+Other limitations of HCES for estimating dietary intake include
+incomplete food lists and inadequate accounting of food produced at home and/or food consumed away from home.",
+128,Patel,2022,Saudi Arabia,"Middle East, North Africa, Afghanistan & Pakistan",H,"To estimate the proportion of households consuming iodized salt in the Aseer region,
+southwestern Saudi Arabia, and assess salt iodization’s adequacy.",Yes,Households,Fortified,Salt,Primary data,Survey,Laboratory,Content,teaspoonful of table salt consumed in their kitchen.,Descriptive statistics,"% households with insufficient iodized table salt samples (less
+than 15 ppm based on the WHO/UNICEF ICCIDD
+classification) 
+
+% households with insufficient iodized table salt samples (less than 70 ppm
+based on Saudi Standards, Metrology and Quality
+Organization “SASO” classification) w",Adequately Fortified,Adequately Fortified,NA,Not stated,NA,NA,NA,
+129,Fiedler b,2015,Bangladesh,South Asia,LM,"To provide evidence on the coverage,costs, and cost-effectiveness of alternative fortificationinterventions to inform nutrition policy-making inBangladesh.",Yes,Households,Fortified,Wheat flour,Secondary data,2005 Household Income and ExpendituresSurvey,Intake/usage,Intake,14-day recall,Descriptive statistics,% persons consuming fortification vehicle,Vehicle,Fortified Vehicle,NA,Not stated,NA,NA,some of the food items in the HIES that containpotentially fortifiable wheat flour were not included inthese simulations. Most of these are not likely to havea significant additional impact on these estimates dueto low household coverage and consumption estimates,
+129,Fiedler b,2015,Bangladesh,South Asia,LM,"To provide evidence on the coverage,costs, and cost-effectiveness of alternative fortificationinterventions to inform nutrition policy-making inBangladesh.",Yes,Households,Fortified,Edible Oil,Secondary data,2005 Household Income and ExpendituresSurvey,Intake/usage,Intake,14-day recall,Descriptive statistics,% persons consuming fortification vehicle,Vehicle,Fortified Vehicle,NA,Not stated,NA,NA,some of the food items in the HIES that containpotentially fortifiable wheat flour were not included inthese simulations. Most of these are not likely to havea significant additional impact on these estimates dueto low household coverage and consumption estimates,
+130,Leyvraz,2016,India,South Asia,LM,"To determine the coverage and utilization of the Bal
+Amrutham in areas of Telangana where the ICDS program was implemented, to assess the
+accessibility and utilization of the ICDS program, and to determine the associations between
+product coverage and other health and nutrition indicators. A",Yes,"children
+0–35 months of age ",Fortified,Other fortifiable foods,Primary data,Survey,Intake/usage,Intake,Fortification Assessment Coverage Tool questionnaire,Descriptive statistics,"% “any coverage” (i.e., the target child consumes Bal Amrutham sometimes or always)
+
+%  “effective coverage” (i.e., the target child always consumes Bal Amrutham)",Met need,Met need,NA,R,NA,"both coverage and need were assessed, which allowed the analysis of
+the overlap between both indicators. the survey questionnaire was composed of standardized modules, which make the results of this survey comparable to other
+survey results","representative of the population
+living in the catchments areas of the AWCs and are therefore not generalizable to the whole
+population of Telangana. It is not known whetherthe sampling framework excluded vulnerable
+communities and households from the sampling frame",
+131,Doggui,2017,Tunisia,"Middle East, North Africa, Afghanistan & Pakistan",LM,"To assess: (i) the adequacy of the Tunisian strategy for
+improving iodine status using both process (quality of households iodized salt) and impact (UIC among
+school-age children) indicators [5]; and (ii) how these indicators varied according to place of residence,
+socio-economic characteristics, and individual characteristics",No,Households,Fortified,Salt,Secondary data,National survey (no further detail given),Laboratory,Content,30g salt sample,Descriptive statistics,"% households with adequately iodized when the iodine concentration
+ was 15 to <25 (15 to 27 according
+Tunisian legislation)
+% households with non-iodized salt when concentration was null
+% households with inadequately iodized for non-zero concentration but <15
+% households with excessively iodised salt for ≥25 (≥27 in accordance with Tunisian legislation).",Vehicle,Adequately Fortified,NA,Stata,NA,NA," using school children as the sampling
+base for our large random cluster sample provided adequate coverage of the standard 6–12-year target
+age class. Nevertheless, there is increasing evidence that inferring the iodine status of populations,
+based only on data from school-age children, may not be sufficient: Other vulnerable groups, such as
+pregnant and lactating women, should also be included in monitoring programs",
+132,Leyvraz,2017,India,South Asia,LM,"The objective of this article is to review key findings from 11 coverage surveys of IYCF programs distributing or
+selling FCFs or micronutrient powders in 5 countries.",Yes,Children 6-59 months,Fortified,Other fortifiable foods,Secondary data,End-line survey,Intake/usage,Intake,Fortification Assessment Coverage Tool questionnaire,Descriptive statistics,"""% “contact coverage” (i.e., the target child consumes product sometimes or always)
+
+%  “effective coverage” (i.e., the target child always consumes product)""",Met need,Met need,NA,SPSS,NA,"survey designs allowed for comparisons of
+coverage between more and less vulnerable groups, which, to
+our knowledge, is a unique contribution to the literature and
+something that we believe should be standard practice to
+understand the potential for impact of programs among those
+presumably most likely to benefit. The use of standardized and
+validated questionnaires in the FACT modules permitted the
+comparison of results across surveys in very different country
+and programmatic contexts. In particular, the standard definition of message and contact coverage allowed for unique
+crossprogram and crosscountry comparisons","given variable program design and goals, effective coverage
+cannot be directly compared in a similar manner. ",
+133,Fiedler a,2013,Zambia,Sub-Saharan Africa,LM,"To provide information about the need,coverage, and impact of alternative fortification port-folio options to help Zambia overcome its fortificationimpasse",Yes,Households,Fortifiable,Sugar,Secondary data,2006 Living Conditions MonitoringSurvey,Intake/usage,Intake,14-day recall,Descriptive statistics,% of households apparently consuming potential food vehicles,Vehicle,Fortifiable Vehicle ,NA,Not stated,NA,NA,NA,
+133,Fiedler a,2013,Zambia,Sub-Saharan Africa,LM,"To provide information about the need,coverage, and impact of alternative fortification port-folio options to help Zambia overcome its fortificationimpasse",Yes,Households,Fortifiable,Edible Oil,Secondary data,2006 Living Conditions MonitoringSurvey,Intake/usage,Intake,14-day recall,Descriptive statistics,% of households apparently consuming potential food vehicles,Vehicle,Fortifiable Vehicle ,NA,Not stated,NA,NA,NA,
+133,Fiedler a,2013,Zambia,Sub-Saharan Africa,LM,"To provide information about the need,coverage, and impact of alternative fortification port-folio options to help Zambia overcome its fortificationimpasse",Yes,Households,Fortifiable,Wheat flour,Secondary data,2006 Living Conditions MonitoringSurvey,Intake/usage,Intake,14-day recall,Descriptive statistics,% of households apparently consuming potential food vehicles,Vehicle,Fortifiable Vehicle ,NA,Not stated,NA,NA,NA,
+133,Fiedler a,2013,Zambia,Sub-Saharan Africa,LM,"To provide information about the need,coverage, and impact of alternative fortification port-folio options to help Zambia overcome its fortificationimpasse",Yes,Households,Fortifiable,Maize,Secondary data,2006 Living Conditions MonitoringSurvey,Intake/usage,Intake,14-day recall,Descriptive statistics,% of households apparently consuming potential food vehicles,Vehicle,Fortifiable Vehicle ,NA,Not stated,NA,NA,NA,
+134,Hund,2013,Uzbekistan,Europe & Central Asia,LM,"assessing the iron, folate and inflammation status of non-pregnant
+WRA following the implementation of the National Flour Fortification
+Program.",No,Women of reproductive age,Fortified,Wheat flour,Secondary data,LC-LQAS,Intake/usage,Intake,No detail given,Inferential statistics,% households with some typre of wheat flour,Vehicle,Fortified Vehicle,NA,Stata,NA,NA,NA,
+135,Fiedler b,2013,Zambia,Sub-Saharan Africa,LM,To provide evidence-based fortificationoptions with the hope of reinvigorating the Zambianfortification program,No,Households,Fortifiable,Edible Oil,Secondary data,Living ConditionsMonitoringSurvey 2004,Intake/usage,Intake,14-day recall,Descriptive statistics,% of households consuming  fortifiable food vehicles,Vehicle,Fortifiable Vehicle ,NA,Not stated,NA,NA,NA,
+135,Fiedler b,2013,Zambia,Sub-Saharan Africa,LM,To provide evidence-based fortificationoptions with the hope of reinvigorating the Zambianfortification program,No,Households,Fortifiable,Wheat flour,Secondary data,Living ConditionsMonitoringSurvey 2005,Intake/usage,Intake,14-day recall,Descriptive statistics,% of households consuming  fortifiable food vehicles,Vehicle,Fortifiable Vehicle ,NA,Not stated,NA,NA,NA,
+135,Fiedler b,2013,Zambia,Sub-Saharan Africa,LM,To provide evidence-based fortificationoptions with the hope of reinvigorating the Zambianfortification program,No,Households,Fortifiable,Sugar,Secondary data,Living ConditionsMonitoringSurvey 2006,Intake/usage,Intake,14-day recall,Descriptive statistics,% of households consuming  fortifiable food vehicles,Vehicle,Fortifiable Vehicle ,NA,Not stated,NA,NA,NA,
+135,Fiedler b,2013,Zambia,Sub-Saharan Africa,LM,To provide evidence-based fortificationoptions with the hope of reinvigorating the Zambianfortification program,No,Households,Fortifiable,Maize,Secondary data,Living ConditionsMonitoringSurvey 2007,Intake/usage,Intake,14-day recall,Descriptive statistics,% of households consuming  fortifiable food vehicles,Vehicle,Fortifiable Vehicle ,,Not stated,NA,NA,NA,
+136,Fiedler,2014,Zambia,Sub-Saharan Africa,LM,"To analyze combinations of the two currentprograms—sugar fortification and Child Health Week(CHW)—together with four prospective programs—veg-etable oil fortification, wheat flour fortification, maizemeal fortification, and biofortified vitamin A maize—toidentify Zambia’s optimal vitamin A portfolio",No,Households,Fortifiable,Sugar,Secondary data,2006 LCMS,Intake/usage,Intake,Not specified,Descriptive statistics,% of households consuming  food vehicles,Vehicle,Fortifiable Vehicle ,NA,Not stated,NA,NA,NA,
+136,Fiedler,2014,Zambia,Sub-Saharan Africa,LM,"To analyze combinations of the two currentprograms—sugar fortification and Child Health Week(CHW)—together with four prospective programs—veg-etable oil fortification, wheat flour fortification, maizemeal fortification, and biofortified vitamin A maize—toidentify Zambia’s optimal vitamin A portfolio",No,Households,Fortifiable,Wheat flour,Secondary data,2006 LCMS,Intake/usage,Intake,Not specified,Descriptive statistics,% of households consuming  food vehicles,Vehicle,Fortifiable Vehicle ,NA,Not stated,NA,NA,NA,
+136,Fiedler,2014,Zambia,Sub-Saharan Africa,LM,"To analyze combinations of the two currentprograms—sugar fortification and Child Health Week(CHW)—together with four prospective programs—veg-etable oil fortification, wheat flour fortification, maizemeal fortification, and biofortified vitamin A maize—toidentify Zambia’s optimal vitamin A portfolio",No,Households,Fortifiable,Maize,Secondary data,2006 LCMS,Intake/usage,Intake,Not specified,Descriptive statistics,% of households consuming  food vehicles,Vehicle,Fortifiable Vehicle ,NA,Not stated,NA,NA,NA,
+136,Fiedler,2014,Zambia,Sub-Saharan Africa,LM,"To analyze combinations of the two currentprograms—sugar fortification and Child Health Week(CHW)—together with four prospective programs—veg-etable oil fortification, wheat flour fortification, maizemeal fortification, and biofortified vitamin A maize—toidentify Zambia’s optimal vitamin A portfolio",No,Households,Fortifiable,Edible Oil,Secondary data,2006 LCMS,Intake/usage,Intake,Not specified,Descriptive statistics,% of households consuming  food vehicles,Vehicle,Fortifiable Vehicle ,NA,Not stated,NA,NA,NA,
+137,Solomon ,2014,South Africa,Sub-Saharan Africa,UM,Estimate the prevalence of iodine deficiency in the district. ,No,Households,Fortified,Salt,Primary data,Survey,Laboratory,Content," 5
+teaspoons of salt (fine or coarse)",Inferential statistics,"% households coverage of household salt with > 15 ppm, (no iodine) 0ppm and between (inadequate) 0 -15 ppm,",Adequately Fortified,Adequately Fortified,NA,SPSS,NA,NA,NA,
+138,Somalia Ministry of Health,2020,Somalia,Sub-Saharan Africa,L,"Obtain updated and reliable information on the current micronutrient status of women of reproductive age and children 6-59 months
+of age. ",No,Households,Fortified,Salt,Primary data,Micronutrient survey,Laboratory,Content,Not specified,Inferential statistics,"% households coverage of adequately iodized household salt with > 15 ppm, (no iodine) 0ppm",Adequately Fortified,Adequately Fortified,NA,Stata,NA,NA,"potentially biased sample derived from the Somalia
+population. Numerous areas had to be excluded from the sample frame due to security
+concerns. ",
+139,Mozambique Ministry of Health,2012,Mozambique,Sub-Saharan Africa,L,"To assess the micronutrient status of non-pregnant women of reproductive age (15-49 years) (NPW),
+pregnant women (PW), and pre-SAC",No,Households,Fortifiable,Wheat flour,Primary data,Survey,Expenditure,Intake,Procurement ,,% households procuring fortifiable food,Vehicle,Fortifiable Vehicle ,NA,Stata,NA,NA,NA,
+139,Mozambique Ministry of Health,2012,Mozambique,Sub-Saharan Africa,L,"To assess the micronutrient status of non-pregnant women of reproductive age (15-49 years) (NPW),
+pregnant women (PW), and pre-SAC",No,Households,Fortifiable,Sugar,Primary data,Survey,Expenditure,Intake,Procurement ,,% households procuring fortifiable food,Vehicle,Fortifiable Vehicle ,NA,Stata,NA,NA,NA,
+139,Mozambique Ministry of Health,2012,Mozambique,Sub-Saharan Africa,L,"To assess the micronutrient status of non-pregnant women of reproductive age (15-49 years) (NPW),
+pregnant women (PW), and pre-SAC",No,Households,Fortifiable,Edible Oil,Primary data,Survey,Expenditure,Intake,Procurement ,,% households procuring fortifiable food,Vehicle,Fortifiable Vehicle ,NA,Stata,NA,NA,NA,
+140,Solomon Islands Ministry of Health and Medical Services,2017,Solomon Islands,East Asia & Pacific,LM,"To provide current and reliable data on fertility and family
+planning behaviour, child mortality, adult and maternal mortality, children’s nutritional status, the use of
+maternal and child healthcare services, knowledge of HIV and AIDS, and other health-related issues",No,Households,Fortified,Salt,Primary data,DHS,Rapid test,Content,Teaspoon of salt,Inferential statistics,% households with tested salt that is iodised (>15 ppm),Adequately Fortified,Adequately Fortified,NA,Not stated,NA,NA,NA,
+141,Sierra Leone Ministry of Health and Sanitation,2015,Sierra Leone,Sub-Saharan Africa,L,"1. The proportion of households using salt which is sufficiently iodized to
+maintain elimination of iodine deficiency disease (i.e. ≥15 ppm potassium
+iodate as per international standards) by quantitative measurement of
+salt iodine content.
+2. The prevalence and severity of anemia among children 6-59 months of
+age, non-pregnant women and pregnant women by measuring
+hemoglobin concentration in whole blood.
+3. The prevalence of iron deficiency among children 6-59 months of age and
+non-pregnant women by measuring plasma ferritin. Ferritin
+concentrations were adjusted for inflammation [14] .
+4. The prevalence of iron deficiency anemia (i.e. concurrent anemia and iron
+deficiency) among children 6-59 months of age and non-pregnant women
+using hemoglobin and ferritin concentrations.
+5. The prevalence of vitamin A deficiency among children 6-59 months of
+age and non-pregnant women by measuring retinol-binding protein (RBP)
+in plasma2
+. RBP levels were adjusted for inflammation [15].
+6. The prevalence of folate and vitamin B12 deficiencies among nonpregnant women by measuring concentrations of both biomarkers in
+plasma.
+7. The prevalence of iodine deficiency in both non-pregnant women and
+pregnant women by measuring urinary iodine content.
+8. The prevalence of malaria among children 6-59 months of age, nonpregnant women and pregnant women using a rapid diagnostic test for P.
+falciparum infection. ",Yes,Households,Fortified,Salt,Primary data,Micronutrient survey,Laboratory,Content,,Inferential statistics,% households with salt iodine 0-14.9 ppm and salt iodine ≥ 15 ppm ,Adequately Fortified,Adequately Fortified,"As a quality control
+measure, every 10th specimen was reanalyzed, and non-concordant values reassessed.
+Overall coefficient of variation was well below 5% between two technical replicates. ",SPSS,NA,NA,NA,
+141,Sierra Leone Ministry of Health and Sanitation,2015,Sierra Leone,Sub-Saharan Africa,L,"1. The proportion of households using salt which is sufficiently iodized to
+maintain elimination of iodine deficiency disease (i.e. ≥15 ppm potassium
+iodate as per international standards) by quantitative measurement of
+salt iodine content.
+2. The prevalence and severity of anemia among children 6-59 months of
+age, non-pregnant women and pregnant women by measuring
+hemoglobin concentration in whole blood.
+3. The prevalence of iron deficiency among children 6-59 months of age and
+non-pregnant women by measuring plasma ferritin. Ferritin
+concentrations were adjusted for inflammation [14] .
+4. The prevalence of iron deficiency anemia (i.e. concurrent anemia and iron
+deficiency) among children 6-59 months of age and non-pregnant women
+using hemoglobin and ferritin concentrations.
+5. The prevalence of vitamin A deficiency among children 6-59 months of
+age and non-pregnant women by measuring retinol-binding protein (RBP)
+in plasma2
+. RBP levels were adjusted for inflammation [15].
+6. The prevalence of folate and vitamin B12 deficiencies among nonpregnant women by measuring concentrations of both biomarkers in
+plasma.
+7. The prevalence of iodine deficiency in both non-pregnant women and
+pregnant women by measuring urinary iodine content.
+8. The prevalence of malaria among children 6-59 months of age, nonpregnant women and pregnant women using a rapid diagnostic test for P.
+falciparum infection. ",Yes,Households,Fortifiable,Edible Oil,Primary data,Micronutrient survey,Intake/usage,Intake,,Inferential statistics,% households using commercially produced vegetable oil,Vehicle,Fortifiable Vehicle ,NA,SPSS,NA,NA,NA,
+141,Sierra Leone Ministry of Health and Sanitation,2015,Sierra Leone,Sub-Saharan Africa,L,"1. The proportion of households using salt which is sufficiently iodized to
+maintain elimination of iodine deficiency disease (i.e. ≥15 ppm potassium
+iodate as per international standards) by quantitative measurement of
+salt iodine content.
+2. The prevalence and severity of anemia among children 6-59 months of
+age, non-pregnant women and pregnant women by measuring
+hemoglobin concentration in whole blood.
+3. The prevalence of iron deficiency among children 6-59 months of age and
+non-pregnant women by measuring plasma ferritin. Ferritin
+concentrations were adjusted for inflammation [14] .
+4. The prevalence of iron deficiency anemia (i.e. concurrent anemia and iron
+deficiency) among children 6-59 months of age and non-pregnant women
+using hemoglobin and ferritin concentrations.
+5. The prevalence of vitamin A deficiency among children 6-59 months of
+age and non-pregnant women by measuring retinol-binding protein (RBP)
+in plasma2
+. RBP levels were adjusted for inflammation [15].
+6. The prevalence of folate and vitamin B12 deficiencies among nonpregnant women by measuring concentrations of both biomarkers in
+plasma.
+7. The prevalence of iodine deficiency in both non-pregnant women and
+pregnant women by measuring urinary iodine content.
+8. The prevalence of malaria among children 6-59 months of age, nonpregnant women and pregnant women using a rapid diagnostic test for P.
+falciparum infection. ",Yes,Households,Fortifiable,Wheat flour,Primary data,Micronutrient survey,Intake/usage,Intake,,Inferential statistics,% households using commercially produced wheat flour,Vehicle,Fortifiable Vehicle ,NA,SPSS,NA,NA,NA,
+142,Namibia Ministry of Health and Social Services,2014,Namibia,Sub-Saharan Africa,UM,"To provide estimates of key population and health indicators, including fertility and mortality rates, for the country as a whole and for urban and rural areas.",No,Households,Fortified,Salt,Primary data,DHS,Rapid test,Content,Teaspoon of salt,Inferential statistics,% households with tested salt that is iodised,Vehicle,Fortified Vehicle,NA,Not stated,NA,NA,NA,
+143,Ethiopia Public Health Institute,2016,Ethiopia,Sub-Saharan Africa,L,"To estimate the prevalence of selected micronutrient deficiencies among children (age 6 to 59
+months), school children (age 5 to 14 years), non-pregnant women of reproductive (age 15 to 49
+years) in Ethiopia.",No,Households,Fortified,Salt,Primary data,Micronutrient survey,Laboratory,Content,,Inferential statistics,% households with adequately iodised salt (>15 ppm) and inadequately iodised salt (<15 ppm),Adequately Fortified,Adequately Fortified,NA,Stata,NA,NA,NA,
+144,"Tanzania Ministry of Health, Community Development, Gender, Elderly and Children ",2019,Tanzania,Sub-Saharan Africa,LM,"To assess nutritional status of children aged 0-59 months and of women aged
+15-49 years, coverage level of infant and young child feeding practices, coverage of micronutrient interventions
+and access to sanitation and hygiene facilities, in Tanzania (at regional and national level). 
+",Yes,Households,Fortified,Salt,Primary data,Micronutrient survey,Laboratory,Content,Tablespoon of salt,Inferential statistics,"% households  with no iodine (0 ppm), inadequate (<10 ppm), inadequate (10 to <15 ppm), adequate (>= 15 ppm) ",Adequately Fortified,Adequately Fortified,NA,Stata,NA,NA,"Missing salt samples
+According to the survey questionnaires filled by the teams during data collection and the laboratory results, a
+total of 142 salt samples were missing. For Dodoma and Dar es Salaam regions, the salt samples from 8 and
+15 clusters respectively were not analyzed by the laboratory. One cluster was missing in Pwani, Mtwara and
+Geita",
+145,"Ministry of Health
+of the Republic of Uzbekistan",2019,Uzbekistan,Europe & Central Asia,LM,"To obtain updated and reliable information
+on the current micronutrient status of children 6-59 months of age and women
+15-49 years of age in Uzbekistan",No,Households,Fortified,Salt,Primary data,Micronutrient survey,Laboratory,Content,,Inferential statistics,"Proportion of households in which salt was adequately iodized (iodine
+concentration is ≥ 15 ppm)",Adequately Fortified,Adequately Fortified,"Additionally, for the analysis of samples from the UNS, the laboratory was provided a
+high quality salt sample with known iodine content and was run roughly every thirtieth
+sample. This external quality control sample was prepared by Südwestdeutsche
+Salzwerke AG, Heilbronn, Germany",SPSS,NA,"produce representative results for each of the 14
+oblasts, and oblast-specific estimates were achieved due to high response rates. 
+ Quantitative analysis of salt iodine content allowed for a more accurate estimation
+of household coverage with adequately iodized salt than previous estimations.",NA,
+145,"Ministry of Health
+of the Republic of Uzbekistan",2019,Uzbekistan,Europe & Central Asia,LM,"To obtain updated and reliable information
+on the current micronutrient status of children 6-59 months of age and women
+15-49 years of age in Uzbekistan",No,Households,Fortified,Wheat flour,Primary data,Micronutrient survey,Laboratory,Content,,Inferential statistics,"Proportion of households in which flour iron concentration
+was ≥ 30 ppm",Adequately Fortified,Adequately Fortified,"In selected flour samples, presence of iron was detected by a quantitative atomic
+absorption spectrophotometric method as an additional QC measure. The quantitative
+results are not shown in this report, but they confirmed that the semi-quantitative
+assessment adequately discerned the different categories of 40, 60, and 90 ppm. ",SPSS,NA,NA,NA,
+146,Jordan Ministry of Health,2011,Jordan,"Middle East, North Africa, Afghanistan & Pakistan",UM,"1) The prevalence of anemia, iron deficiency, and iron deficiency anemia in women and
+children.
+2) The prevalence of vitamin A deficiency in women and children.
+3) The prevalence of vitamin D deficiency in women and children.
+4) The prevalence of vitamin B12 deficiency in women.
+5) The prevalence of folate deficiency in women.
+6) The percentage of households that possess bread fortified with micronutrients.
+15
+7) The percentage of households that possess adequately iodized salt.
+8) The anthropometric status of children.",Yes,Households,Fortified,Salt,Primary data,Micronutrient survey,Laboratory,Content,100 g of salt ,Inferential statistics,"% of households had salt that was adequately iodized (≥
+15.0 ppm)",Adequately Fortified,Adequately Fortified,NA,SPSS,NA,NA,NA,
+146,Jordan Ministry of Health,2011,Jordan,"Middle East, North Africa, Afghanistan & Pakistan",UM,"1) The prevalence of anemia, iron deficiency, and iron deficiency anemia in women and
+children.
+2) The prevalence of vitamin A deficiency in women and children.
+3) The prevalence of vitamin D deficiency in women and children.
+4) The prevalence of vitamin B12 deficiency in women.
+5) The prevalence of folate deficiency in women.
+6) The percentage of households that possess bread fortified with micronutrients.
+15
+7) The percentage of households that possess adequately iodized salt.
+8) The anthropometric status of children.",Yes,Households,Fortified,Wheat flour,Primary data,Micronutrient survey,Laboratory,Content, 200 g of bread,Inferential statistics,Percent of households with iron-fortified bread,Vehicle,Fortified Vehicle,"a subsample of
+bread samples was also measured using atomic absorption spectrophotometric analysis (AACC
+International, Method 40-70, 1999) at the Royal Scientific Society (RSS)",SPSS,NA,NA,NA,
+147,Mongolia Ministry of Health,2017,Mongolia,East Asia & Pacific,LM,"To assess the current nutrition status of the Mongolian population,
+estimate the prevalence of diet- and nutrition-related conditions among specific groups at risk for
+malnutrition, and identify next steps for improving the overall nutrition situation in the country. ",No,Households,Fortified,Salt,Primary data,Micronutrient survey,Laboratory,Content,,Inferential statistics,"Percentage of households consuming adequately iodized salt (≥
+15 ppm of iodine)",Adequately Fortified,Adequately Fortified,NA,SPSS,NA,NA,"Survey sampling was based on local population registries and, therefore, limited the opportunity for unregistered households with children 0-59 months
+to be included in the survey",
+148,Nepal Ministry of Health,2017,Nepal,South Asia,L,To provide up-to-date estimates of basic demographic and health indicators.,No,Households,Fortified,Salt,Primary data,DHS,Rapid test,Content,,Descriptive statistics,Among households with tested salt % with iodised salt (>15 ppm),Adequately Fortified,Adequately Fortified,NA,Not stated,NA,NA,NA,
+149,UNICEF,2015,"Yemen, Rep.","Middle East, North Africa, Afghanistan & Pakistan",LM,"To provide a nationally (by zones) representative data on the prevalence of iodine deficiency as well as household consumption of iodised salt, to assist policy makers and program managers in developing, mainstreaming monitoring, and evaluating programme interventions against IDD in the country.",Yes,Households,Fortified,Salt,Primary data,Survey,Rapid test,Content,,Descriptive statistics,% of households consuming adequately iodized salt,Adequately Fortified,Adequately Fortified,NA,SPSS,NA,NA,NA,
+150,South Africa National Department of Health,2019,South Africa,Sub-Saharan Africa,UM,"To provide up-to-date estimates of basic demographic and
+health indicators. ",No,Households,Fortified,Salt,Primary data,DHS,Laboratory,Content,,Descriptive statistics,"% households inadequately iodised salt (<15 ppm), adequately iodised salt (≥15 ppm), excessively
+iodised salt (>80 ppm)",Adequately Fortified,Adequately Fortified,NA,Not stated,NA,NA,NA,
+151,National Centre of Public Health of the Ministry of Health of the Republic of Moldova,2014,Moldova,Europe & Central Asia,LM,"The 2012 Moldova MICS has as its primary objectives:
+•	 To collect relevant data on the situation of children and women in Moldova, especially those related to
+areas of health, education, social protection, etc.
+•	 To assess the progress toward attaining the goals of the “A World Fit for Children” action plan, the
+Millennium Development Goals and other national objectives.
+•	 To provide solid evidence for planning and decision-making in the areas of maternal and child health,
+education, social protection, etc.
+•	 To strengthen the capacity of Governmental Institutions in carrying out surveys based on household
+interviewing, data collection and analysis.
+•	 To support planning and monitoring of social policies with a focus on equity and disparities that exist in
+the country",No,Households,Fortified,Salt,Primary data,MICS,Rapid test,Content,,Descriptive statistics,Percentage of households consuming adequately iodized salt (>15 ppm),Adequately Fortified,Adequately Fortified,NA,SPSS,NA,NA,NA,
+152,Nigeria National Bureau of Statistics,2017,Nigeria,Sub-Saharan Africa,LM,"To provide up-to-date information for assessing the situation of children and women in Nigeria;
+x To generate data for the critical assessment of the progress made in various programme areas, and to
+identify areas that require more attention;
+x To contribute to the generation of baseline data for the SDG;
+x To furnish data needed for monitoring progress toward goals established in the post Millennium
+Declaration and other internationally agreed goals, as a basis for future action;
+x To provide disaggregated data to identify disparities among various groups to enable evidence based
+actions aimed at social inclusion of the most vulnerable;",No,Households,Fortified,Salt,Primary data,MICS,Rapid test,Content,,Descriptive statistics,"Percentage of households with salt testing greater than zero per
+million iodide/iodate",Vehicle,Fortified Vehicle,NA,SPSS,NA,NA,NA,
+153,National Institute of Statistics of Rwanda,2016,Rwanda,Sub-Saharan Africa,L,"To obtain current information on demographic and health indicators, including family planning; maternal mortality; infant and child mortality; nutrition status of mothers
+ and children; prenatal care, delivery, and postnatal care; childhood diseases; and pediatric immunization. ",No,Households,Fortified,Salt,Primary data,DHS,Rapid test,Content,Teaspoon of salt,Descriptive statistics,Among households with tested salt % with iodised salt (>15 ppm),Adequately Fortified,Adequately Fortified,NA,Not stated,NA,NA,NA,
+154,National Institute of Statistics of Cambodia,2015,Cambodia,East Asia & Pacific,LM," To provide the Ministry of Health (MOH), Ministry of
+Planning (MOP), and other relevant institutions and users with updated and reliable data on infant and
+child mortality, fertility preferences, family planning behavior, maternal mortality, utilization of maternal
+and child health services, health expenditures, women’s status, and knowledge and behavior regarding
+HIV/AIDS and other sexually transmitted infections. ",No,Households,Fortified,Salt,Primary data,DHS,Rapid test,Content,,Descriptive statistics,Among households with tested salt % with iodised salt (>15 ppm),Adequately Fortified,Adequately Fortified,NA,Not stated,NA,NA,NA,
+155,UNICEF Bangladesh,2013,Bangladesh,South Asia,L,"To estimate the status of key micronutrients (vitamin A, iron, iodine) for the selected
+population groups, e.g. pre-school age children (pre-SAC;6–59 months old), non-pregnant
+non-lactating women of reproductive age (NPNL, 15–49 years of age), and school-age
+children (SAC; 6–14 years old) for rural, urban, and urban slums strata,",No,Households,Fortified,Salt,Primary data,Micronutrient survey,Laboratory,Content,,Inferential statistics,"% households using adequately iodised alt (>15 ppm), with presence of iodine (>=5ppm)",Adequately Fortified,Adequately Fortified,NA,Stata,NA,NA,NA,
+156,"National Nutrition Agency (NaNA)-Gambia,",2019,Gambia,Sub-Saharan Africa,L,"to obtain updated and reliable information on the current
+micronutrient status and diet-related NCDs of women 15-49 years of age and of micronutrient
+status of children 6-59 months of age in The Gambia.",No,Households,Fortified,Salt,Primary data,Micronutrient survey,Laboratory,Content,,Inferential statistics,% households using adequately iodised alt (>15 ppm),Adequately Fortified,Adequately Fortified,"Every tenth sample
+was measured in duplicate and a quality control sample was measured every day before the
+analyses to serve as a quality control mechanism.",Stata,NA,NA,NA,
+157,Myanmar Ministry of Health and Sports,2019,Myanmar,East Asia & Pacific,LM,"To provide program managers and policy makers the
+update and reliable data required for planning, implementation and monitoring and
+evaluation of nutrition interventions in Myanmar.",No,Households,Fortified,Salt,Primary data,Micronutrient survey,Laboratory,Content,,Descriptive statistics,% households using adequately iodised alt (>15 ppm),Adequately Fortified,Adequately Fortified,"Presence of iodine in salt was measure by rapid test kit and countered checked by
+titration in the laboratory",Stata,NA,NA,NA,
+158,National Statistical Committee of the Kyrgyz Republic ,2019,Kyrgyz Republic,Europe & Central Asia,LM,"To provide high quality data for assessing the situation of children, adolescents, women and
+households in Kyrgyzstan;
+ To furnish data needed for monitoring progress toward national goals, as a basis for future action;
+ To collect disaggregated data for the identification of disparities, to inform policies aimed at social
+inclusion of the most vulnerable;
+ To validate data from other sources and the results of focused interventions;
+ To generate data on national and global SDG indicators;
+ To generate internationally comparable data for the assessment of the progress made in various
+areas, and to put additional efforts in those areas that require more attention;
+ To generate behavioural and attitudinal data not available in other data sources",No,Households,Fortified,Salt,Primary data,Micronutrient survey,Rapid test,Content,,Descriptive statistics,"Percentage of households with salt testing positive for any iodate among households in
+which salt was tested or where there was no salt",Vehicle,Fortified Vehicle,NA,SPSS,NA,NA,NA,
+159,Thailand National Statistical Office,2019,Thailand,East Asia & Pacific,UM,"To provide high quality data for assessing the situation of children, adolescents, women and households in
+Thailand;
+• To furnish data needed for monitoring progress toward national goals, as a basis for future action;
+• To collect disaggregated data for the identification of disparities, to inform policies aimed at social inclusion of
+the most vulnerable;
+• To validate data from other sources and the results of focused interventions;
+• To generate data on national and global SDG indicators;
+• To generate internationally comparable data for the assessment of the progress made in various areas, and to
+put additional efforts in those areas that require more attention;
+• To generate behavioural and attitudinal data not available in other data sources.",No,Households,Fortified,Salt,Primary data,MICS,Rapid test,Content,,Descriptive statistics,"Percentage of households with salt testing positive for any iodate/iodide among households in which salt was
+tested or where there was no salt",Vehicle,Fortified Vehicle,NA,SPSS,NA,NA,NA,
+160,Malawi National Statistical Office ,2017,Malawi,Sub-Saharan Africa,L,To provide up-to-date data to support the planning and monitoring and evaluation of nutrition interventions in Malawi. ,No,Households,Fortified,Salt,Primary data,Micronutrient survey,Laboratory,Content,,Inferential statistics,% households using adequately iodised salt (>15 ppm),Adequately Fortified,Adequately Fortified,NA,Other,SAS,NA,NA,
+160,Malawi National Statistical Office ,2017,Malawi,Sub-Saharan Africa,L,To provide up-to-date data to support the planning and monitoring and evaluation of nutrition interventions in Malawi. ,No,Households,Fortified,Edible Oil,Primary data,Micronutrient survey,Laboratory,Content,,Inferential statistics,% households using adequately fortified sugar (>15 ppm),Adequately Fortified,Adequately Fortified,NA,Other,SAS,NA,NA,
+160,Malawi National Statistical Office ,2017,Malawi,Sub-Saharan Africa,L,To provide up-to-date data to support the planning and monitoring and evaluation of nutrition interventions in Malawi. ,No,Households,Fortified,Sugar,Primary data,Micronutrient survey,Laboratory,Content,,Inferential statistics,% households using adequately fortified cooking oil (>15 ppm),Adequately Fortified,Adequately Fortified,NA,Other,SAS,NA,NA,
+161,Papua New Guinea National Statistical Office,2019,Papua New Guinea,East Asia & Pacific,LM,To provide up-to-date estimates of basic demographic and health indicators,No,Households,Fortified,Salt,Primary data,DHS,Laboratory,Content,,Descriptive statistics,% households using adequately iodised salt (>15 ppm),Adequately Fortified,Adequately Fortified,NA,Other,SAS,NA,NA,
+162,Mongolia National Statistical Office,2018,Mongolia,East Asia & Pacific,LM,"To provide high quality data for assessing the situation
+of children, adolescents, women and households in
+SISS, Mongolia.
+• To furnish data needed for monitoring progress toward
+national goals, as a basis for future action;
+• To collect disaggregated data for the identification of
+disparities, to inform policies aimed at social inclusion
+of the most vulnerable;
+• To validate data from other sources and the results of
+focused interventions;
+• To generate data on national and global SDG indicators;
+• To generate data in for the assessment of progress in
+some social sectors; 
+To generate internationally comparable data for the
+assessment of the progress made in various areas, and
+to put additional efforts in those areas that require more
+attention;
+• To generate behavioural and attitudinal data not available
+in other data sources.",No,Housholds,Fortified,Salt,Primary data,MICS,Rapid test,Content,,Descriptive statistics,"% households with salt >0 ppm, between 0 and 15 ppm and >15 ppm",Adequately Fortified,Adequately Fortified,NA,SPSS,SAS,NA,NA,
+163,Saeidlou,2017,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan",UM,"To assess total goitre rate (TGR) and urinary iodine concentration (UIC) in
+schoolchildren between 2007 and 2015, percentage of iodized salt consumption
+by households, and salt iodine content at production, distribution and household
+levels in north-west Iran",Yes,Households,Fortified,Salt,Primary data,Survey,Rapid test,Content,,Descriptive statistics, % of households using adequately iodized salt ,Adequately Fortified,Adequately Fortified,"Approximately 10 % of
+salt samples were randomly selected and assessed using the
+iodometric titration method for quantifying iodine content,
+and values are shown in parts per million (ppm)",SPSS,NA,NA,NA,
+164,Nutrition International,2019,India,South Asia,LM,"Estimate the coverage of adequately iodised salt at the
+household level",Yes,Households,Fortified,Salt,Primary data,Survey,Laboratory,Content,50 gm of cooking salt,Descriptive statistics, % of households using adequately iodized salt ,Adequately Fortified,Adequately Fortified,NA,SPSS,NA,NA,NA,
+165,Kiribati National Statistics Office,2019,Kiribati,East Asia & Pacific,LM,"* To provide high quality data for assessing the situation of children, adolescents, women and
+households in KSDIS;
+• To furnish data needed for monitoring progress toward national goals, as a basis for future
+action;
+• To collect disaggregated data for the identification of disparities, to inform policies aimed at
+social inclusion of the most vulnerable;
+• To validate data from other sources and the results of focused interventions;
+• To generate data on national and global SDG indicators;
+• To generate internationally comparable data for the assessment of the progress made in various
+areas, and to put additional efforts in those areas that require more attention;
+• To generate behavioural and attitudinal data not available in other data sources.",No,Households,Fortified,Salt,Primary data,MICS,Rapid test,Content,,Descriptive statistics,% of households with salt iodized salt ,Vehicle,Fortified Vehicle,NA,SPSS,NA,NA,NA,
+166,Ministry of Health Republic of Indonesia,2013,Indonesia,East Asia & Pacific,LM,Provide information based on evidence for health policy formulation at various administration tiers.,No,Households,Fortified,Salt,Primary data,Survey,Rapid test,Content,,Descriptive statistics,% of households consuming iodized salt,Vehicle,Fortified Vehicle,NA,SPSS,NA,NA,NA,
+167,Statistical Agency under the President of the Republic of Tajikistan,2017,Tajikistan,Europe & Central Asia,L,"To provide current and reliable information on population and
+health issues. ",No,Households,Fortified,Salt,Primary data,Survey,Rapid test,Content,,Descriptive statistics,% of households consuming iodized salt,Vehicle,Fortified Vehicle,NA,Not stated,NA,NA,NA,
+168,Palestinian Central Bureau of Statistics,2021,Palestine,Middle East & North Africa,LM,"• To provide high quality data for assessing the situation of children, adolescents, women and
+households in Palestine;
+• To furnish data needed for monitoring progress toward national goals, as a basis for future action;
+• To collect disaggregated data for the identification of disparities, to inform policies aimed at
+social inclusion of the most vulnerable;
+• To validate data from other sources and the results of focused interventions;
+• To generate data on national and global SDG indicators;
+• To generate internationally comparable data for the assessment of the progress made in
+various areas, and to put additional efforts in those areas that require more attention;
+• To generate behavioural and attitudinal data not available in other data sources",No,Households,Fortified,Salt,Primary data,MICS,Rapid test,Content,,Descriptive statistics,"Percentage of households with salt testing positive
+for any iodide/iodate",Vehicle,Fortified Vehicle,NA,SPSS,NA,NA,NA,
+169,Uganda Bureau of Statistics,2016,Uganda,Sub-Saharan Africa,L,To provide up-to-date estimates of basic demographic and health indicators,No,Households,Fortified,Salt,Primary data,DHS,Rapid test,Content,,Descriptive statistics,% of households consuming iodized salt,Vehicle,Fortified Vehicle,NA,Not stated,NA,NA,NA,
+170,Ministry of Health of the Republic of Azerbaijan,2015,Azerbaijan,Europe & Central Asia,UM,"To assess the nutrition and health status of
+children, non-pregnant women, and pregnant women. ",No,Households,Fortified,Salt,Primary data,Survey,Rapid test,Content,,Descriptive statistics,% of households consuming iodized salt,Vehicle,Fortified Vehicle,NA,SPSS,NA,NA,NA,
+171,Ministry of Health and Population,2018,Nepal,South Asia,L," assesses micronutrient status among representative populations in Nepal,
+including specifically the status of vitamins A, iron, folate, iodine, zinc and the condition of
+anemia among vulnerable populations in the country",No,Households,Fortified,Wheat flour,Primary data,Micronutrient status survey,Laboratory,Content,,Descriptive statistics,% household samples containing fortified iron,Vehicle,Fortified Vehicle,NA,SPSS,NA,NA,NA,
+171,Ministry of Health and Population,2018,Nepal,South Asia,L," assesses micronutrient status among representative populations in Nepal,
+including specifically the status of vitamins A, iron, folate, iodine, zinc and the condition of
+anemia among vulnerable populations in the country",No,Households,Fortified,Salt,Primary data,Micronutrient status survey,Laboratory,Content,,Descriptive statistics,% household samples containing adequately iodised salt,Adequately Fortified,Adequately Fortified,NA,SPSS,NA,NA,NA,
+172,GAIN,2017,Uganda,Sub-Saharan Africa,L," to provide information about dietary intake patterns among women
+of reproductive age and young children so that policymakers could make evidence based
+decisions to address vitamin and mineral deficiencies in the country",No,Households,Fortified,Salt,Primary data,FACT,Laboratory,Content,Questionnaire,Descriptive statistics,"% households consuming fortifiable food (Household reports consumption of a food vehicle that
+was not made at home and is assumed to be industrially processed )",Vehicle,Fortified Vehicle,NA,SPSS,NA,NA,NA,
+172,GAIN,2017,Uganda,Sub-Saharan Africa,L," to provide information about dietary intake patterns among women
+of reproductive age and young children so that policymakers could make evidence based
+decisions to address vitamin and mineral deficiencies in the country",No,Households,Fortified,Salt,Primary data,FACT,Laboratory,Content,"Questionnaire, 2006 Uganda Standard ",Descriptive statistics,"% households consuming fortifed food ( Household reports consumption of a food vehicle that
+is known to be fortified and is confirmed by quantitative laboratory testing of the
+household sample or if no sample was available, analyses of sample from the
+reported brand) ",Vehicle,Fortified Vehicle,"As a quality control, a standard density glass filter (Iodine Standard) was measured to control emitter and
+receptor before each set of measurements. Additionally, a standard iodized salt sample was analyzed to control
+the measurement process at regular intervals.",SPSS,NA,NA,NA,
+172,GAIN,2017,Uganda,Sub-Saharan Africa,L," to provide information about dietary intake patterns among women
+of reproductive age and young children so that policymakers could make evidence based
+decisions to address vitamin and mineral deficiencies in the country",No,Households,Fortified,Wheat flour,Primary data,FACT,Laboratory,Content,Questionnaire,Descriptive statistics,"% households consuming fortifiable food (Household reports consumption of a food vehicle that
+was not made at home and is assumed to be industrially processed )",Vehicle,Fortified Vehicle,NA,SPSS,NA,NA,"The term ‘fortified’ for wheat and maize flour was based on the nutrient content
+above the ‘intrinsic value’ for both these foods. Unfortunately, only a small number of
+unfortified samples were used to determine this intrinsic value, four samples for
+wheat flour and four samples for maize. These were not representatively collected
+samples and were all collected in the Capital City of Kampala. The intrinsic iron
+identified during this survey may vary from the intrinsic content measured at another
+time or with more samples. It is also possible that with more than 15 different
+varieties of maize in Uganda (African Seed Trade Association, 2013), the iron
+content also differs with each flour variety. ",
+172,GAIN,2017,Uganda,Sub-Saharan Africa,L," to provide information about dietary intake patterns among women
+of reproductive age and young children so that policymakers could make evidence based
+decisions to address vitamin and mineral deficiencies in the country",No,Households,Fortified,Wheat flour,Primary data,FACT,Laboratory,Content,"Questionnaire, 2006 Uganda Standard ",Descriptive statistics,"% households consuming fortifed food ( Household reports consumption of a food vehicle that
+is known to be fortified and is confirmed by quantitative laboratory testing of the
+household sample or if no sample was available, analyses of sample from the
+reported brand) ",Vehicle,Fortified Vehicle,A wheat and maize spiked flour sample was used to control the accuracy of the analyst measurement. The spiked flour was measured at the beginning of each set of measurements and every 10-20 measurements. Balances were controlled with a calibration weight before each sample was weighed in and calibrated if necessary.,SPSS,NA,NA,NA,
+172,GAIN,2017,Uganda,Sub-Saharan Africa,L," to provide information about dietary intake patterns among women
+of reproductive age and young children so that policymakers could make evidence based
+decisions to address vitamin and mineral deficiencies in the country",No,Households,Fortified,Edible Oil,Primary data,FACT,Laboratory,Content,Questionnaire,Descriptive statistics,"% households consuming fortifiable food (Household reports consumption of a food vehicle that
+was not made at home and is assumed to be industrially processed )",Vehicle,Fortified Vehicle,NA,SPSS,NA,NA,NA,
+172,GAIN,2017,Uganda,Sub-Saharan Africa,L," to provide information about dietary intake patterns among women
+of reproductive age and young children so that policymakers could make evidence based
+decisions to address vitamin and mineral deficiencies in the country",No,Households,Fortified,Edible Oil,Primary data,FACT,Laboratory,Content,"Questionnaire, 2006 Uganda Standard ",Descriptive statistics,"% households consuming fortifed food ( Household reports consumption of a food vehicle that
+is known to be fortified and is confirmed by quantitative laboratory testing of the
+household sample or if no sample was available, analyses of sample from the
+reported brand) ",Vehicle,Fortified Vehicle,"a standard oil sample spiked with a known concentration of retinol palmitate was run every ten measurements
+as a control .",SPSS,NA,NA,NA,
+173,Wang,2020,China,East Asia & Pacific,UM,"to assess whether stopping the supply iodized salt can make iodine nutrition suitable for
+children in all high water iodine areas",No,Households,Fortified,Salt,Primary data,Survey,Laboratory,Content,,Descriptive statistics,Coverage rate of iodized salt (>5mg/L),Vehicle,Fortified Vehicle,"a standard oil sample spiked with a known concentration of retinol palmitate was run every ten measurements
+as a control .",SPSS,NA,NA,NA,
+174,Wang,2019,China,East Asia & Pacific,UM,"The objectives of this study were to 1) analyze data from 1997, 1999,
+2005, 2011, 2014, and 2017, 2) estimate the iodine nutritional status of Shanghai residents, 3) summarize the
+achievements in the prevention and treatment of IDD in
+the past 20 years, and 4) provide suggestions for the next
+stages of iodine supplementation.",No,Households,Fortified,Salt,Secondary data,National IDD Monitoring Program,Laboratory,Content,100 g of household salt sample,Descriptive statistics,"Household coverage with iodized salt was defined as
+the number of households consuming iodized salt divided by the total number of households surveyed.",Vehicle,Fortified Vehicle,NA,Other,SAS,NA,NA,
+175,Zimbabwe National Statistics Agency,2019,Zimbabwe,Sub-Saharan Africa,LM," To provide high quality data for assessing the situation of children, adolescents, women and households in
+Zimbabwe MICS;
+ To furnish data needed for monitoring progress towards national goals, as a basis for future action;
+ To collect disaggregated data for the identification of disparities, to inform policies aimed at social inclusion
+of the most vulnerable;
+ To validate data from other sources and the results of focused interventions;
+ To generate data on national and global SDG indicators;
+ To generate internationally comparable data for the assessment of the progress made in various areas, and
+to put additional efforts in those areas that require more attention;
+ To generate behavioural and attitudinal data not available in other data sources.",No,Households,Fortified,Salt,Primary data,MICS,Rapid test,Content,,Descriptive statistics,% households with iodised salt,Vehicle,Fortified Vehicle,NA,SPSS,NA,NA,NA,
+176,Helen Keller International,2023,Senegal,Sub-Saharan Africa,LM,"To obtain updated and
+reliable information on the total salt and sodium intakes and the contribution of selected foods
+high in salt (and thus, sodium) and in particular of bouillon to the total sodium intake.",No,Households,Fortified,Salt,Primary data,Salt and Sodium Intake Survey ,Laboratory,Content,,Descriptive statistics,% households with adequately iodised salt (>15ppm),Adequately Fortified,Adequately Fortified,NA,Stata,NA,NA,NA,
+177,Fiedler,2014,Kenya,Sub-Saharan Africa,LM,Not specified,No,Households,Fortifiable,Maize,Secondary data,HCES,Expenditure,Intake,,Descriptive statistics,% households purchasing fortifiable maize meal,Vehicle,Fortifiable Vehicle ,"For each country, atype of validation check of the HCES data was doneby comparing the maize data of the HCES withthose of FAO Food Balance Sheets",Not stated,NA,NA,NA,
+177,Fiedler,2014,Uganda,Sub-Saharan Africa,L,Not specified,No,Households,Fortifiable,Maize,Secondary data,HCES,Expenditure,Intake,,Descriptive statistics,% households purchasing fortifiable maize meal,Vehicle,Fortifiable Vehicle ,"For each country, atype of validation check of the HCES data was doneby comparing the maize data of the HCES withthose of FAO Food Balance Sheets",Not stated,NA,NA,NA,
+177,Fiedler,2014,Zambia,Sub-Saharan Africa,LM,Not specified,No,Households,Fortifiable,Maize,Secondary data,HCES,Expenditure,Intake,,Descriptive statistics,% households purchasing fortifiable maize meal,Vehicle,Fortifiable Vehicle ,"For each country, atype of validation check of the HCES data was doneby comparing the maize data of the HCES withthose of FAO Food Balance Sheets",Not stated,NA,NA,NA,
+178,The State Committee of Statistics of Turkmenistan,2017,Turkmenistan,Europe & Central Asia,UM,"To provide up-to-date information for assessing the situation of children and women in
+Turkmenistan;
+ To generate data for the critical assessment of the progress made in various areas, and to
+put additional efforts in those areas that require more attention;
+ To furnish data needed for monitoring progress toward goals established in the Millennium
+Declaration and other internationally agreed upon goals, as a basis for future action;
+To collect disaggregated data for the identification of disparities, to allow for evidence based
+policy-making aimed at social inclusion of the most vulnerable;
+ To contribute to the generation of baseline data for the post-2015 agenda;
+ To validate data from other sources and the results of focused interventions.",No,Households,Fortified,Salt,Primary data,MICS,Rapid test,Content,,Descriptive statistics,% households using adequately iodised salt (>15 ppm),Adequately Fortified,Adequately Fortified,NA,SPSS,NA,NA,NA,

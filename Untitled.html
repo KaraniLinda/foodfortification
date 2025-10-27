@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Child Protection Overview - Redesigned</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fa; /* Light background */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 2rem;
+            box-sizing: border-box;
+        }
+        .slide-container {
+            width: 100%;
+            max-width: 1600px;
+            aspect-ratio: 16 / 9;
+            background-color: #ffffff;
+            border-radius: 1.5rem;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+            display: flex;
+            flex-direction: column;
+            padding: 3rem;
+            box-sizing: border-box;
+            overflow: hidden;
+        }
+        .header-section {
+            margin-bottom: 2rem;
+        }
+        .main-title {
+            font-size: 2.75rem;
+            font-weight: 800;
+            color: #212529; /* Dark grey for title */
+            margin-bottom: 0.75rem;
+            line-height: 1.2;
+        }
+        .key-message {
+            font-size: 1.3rem;
+            font-weight: 400;
+            color: #d13e31; /* Red for emphasis */
+            line-height: 1.5;
+            max-width: 90%;
+        }
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1.8fr; /* Adjust column width */
+            gap: 3rem;
+            flex-grow: 1;
+        }
+        .left-column {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        .section-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #343a40; /* Darker grey for section titles */
+            margin-bottom: 1rem;
+        }
+        .bullet-point {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 0.8rem;
+        }
+        .bullet-icon {
+            flex-shrink: 0;
+            width: 1rem;
+            height: 1rem;
+            background-color: #20c997; /* Teal for bullet */
+            border-radius: 50%;
+            margin-right: 0.75rem;
+            margin-top: 0.35rem; /* Align with text */
+        }
+        .bullet-text {
+            font-size: 1rem;
+            color: #495057;
+            line-height: 1.5;
+        }
+        .bullet-text strong {
+            color: #212529;
+            font-weight: 600;
+        }
+        .highlight-stat {
+            background-color: #ffe0b2; /* Light orange background */
+            border-left: 5px solid #ff9800; /* Orange border */
+            padding: 0.75rem 1rem;
+            border-radius: 0.5rem;
+            margin-top: 1rem;
+        }
+        .highlight-stat p {
+            font-size: 1.05rem;
+            color: #343a40;
+            line-height: 1.4;
+        }
+        .highlight-stat strong {
+            color: #d35400; /* Darker orange for numbers */
+            font-weight: 700;
+        }
+
+        .right-column {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem; /* Space between charts */
+        }
+        .chart-container {
+            background-color: #f0f4f8; /* Chart background */
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            height: 50%; /* Each chart takes half the height */
+            display: flex;
+            flex-direction: column;
+        }
+        .chart-title {
+            font-size: 1.15rem;
+            font-weight: 600;
+            color: #343a40;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+        .chart-image {
+            max-width: 100%;
+            height: auto;
+            flex-grow: 1; /* Allow image to fill space */
+            object-fit: contain; /* Ensure image fits without cropping */
+        }
+        .chart-source {
+            font-size: 0.8rem;
+            color: #6c757d;
+            margin-top: 0.75rem;
+            text-align: right;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 1200px) {
+            .slide-container {
+                padding: 2rem;
+                aspect-ratio: auto;
+                height: auto;
+            }
+            .main-title { font-size: 2.2rem; }
+            .key-message { font-size: 1.1rem; max-width: 100%; }
+            .content-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            .left-column { gap: 1rem; }
+            .chart-container { height: auto; }
+        }
+        @media (max-width: 768px) {
+            body { padding: 1rem; }
+            .slide-container { padding: 1.5rem; border-radius: 1rem; }
+            .main-title { font-size: 1.75rem; margin-bottom: 0.5rem; }
+            .key-message { font-size: 0.95rem; }
+            .section-title { font-size: 1.25rem; margin-bottom: 0.75rem; }
+            .bullet-text { font-size: 0.9rem; }
+            .highlight-stat { padding: 0.6rem 0.8rem; }
+            .highlight-stat p { font-size: 0.9rem; }
+            .chart-title { font-size: 1rem; }
+            .chart-source { font-size: 0.7rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="slide-container">
+        <header class="header-section">
+            <h1 class="main-title">Child Protection</h1>
+            <p class="key-message">
+                Addressing systemic issues in child protection is crucial for investing in human capital and unlocking the region's long-term growth and prosperity.
+            </p>
+        </header>
+
+        <main class="content-grid">
+            <div class="left-column">
+                <section>
+                    <h2 class="section-title">Importance of Child Protection</h2>
+                    <div class="bullet-point">
+                        <div class="bullet-icon"></div>
+                        <p class="bullet-text"><strong>A Critical Investment:</strong> Child protection isn't just a moral obligation; it's a foundational investment in a country's human capital.</p>
+                    </div>
+                    <div class="bullet-point">
+                        <div class="bullet-icon"></div>
+                        <p class="bullet-text"><strong>Fosters Development:</strong> Ensures children are safe from violence, neglect, and exploitation, allowing them to achieve their full health, education, and productivity potential.</p>
+                    </div>
+                    <div class="bullet-point">
+                        <div class="bullet-icon"></div>
+                        <p class="bullet-text"><strong>Unlocks the Demographic Dividend:</strong> A well-protected population is a healthy educated, and productive workforce, essential for long-term economic growth.</p>
+                    </div>
+                </section>
+
+                <section>
+                    <h2 class="section-title">Child Protection in Central Asia: Key Challenges</h2>
+                    <div class="bullet-point">
+                        <div class="bullet-icon"></div>
+                        <p class="bullet-text"><strong>High Institutionalization Rates:</strong> Nearly <strong class="text-red-600">60,000 children</strong> in the region are in residential care, with a rate of <strong class="text-red-600">203 per 100,000</strong>, which is almost double the global average.</p>
+                    </div>
+                    <div class="bullet-point">
+                        <div class="bullet-icon"></div>
+                        <p class="bullet-text"><strong>Social Service Workforce Gaps:</strong> There's a severe shortage of social service workers, particularly in Tajikistan (<strong class="text-red-600">11 per 100,000 children</strong>) and Turkmenistan (<strong class="text-red-600">2 per 100,000 children</strong>), hindering family support.</p>
+                    </div>
+                    <div class="bullet-point">
+                        <div class="bullet-icon"></div>
+                        <p class="bullet-text"><strong>Widespread Violent Discipline:</strong> Four out of five countries in the region exceed the global average of <strong class="text-red-600">60.2%</strong> prevalence of violent discipline.</p>
+                    </div>
+                    <div class="highlight-stat">
+                        <p><strong>Critical Insight:</strong> Kazakhstan has the lowest social service workforce density at <strong class="font-bold text-orange-700">6.4 per 100,000 children</strong>, despite being a regional best performer in some social protection areas, highlighting a key gap.</p>
+                    </div>
+                </section>
+            </div>
+
+            <div class="right-column">
+                <div class="chart-container">
+                    <h3 class="chart-title">Figure 14: Children in residential care (number per 100,000)</h3>
+                    <img src="http://googleusercontent.com/file_content/6" alt="Children in residential care chart" class="chart-image">
+                    <p class="chart-source">Source: Created by Author with data from different sources*</p>
+                </div>
+                <div class="chart-container">
+                    <h3 class="chart-title">Figure 15: Social service workforce (per 100,000 children)</h3>
+                    <img src="http://googleusercontent.com/file_content/6" alt="Social service workforce chart" class="chart-image">
+                    <p class="chart-source">Source: Created by the Author with data from LSA</p>
+                </div>
+                 <div class="chart-container">
+                    <h3 class="chart-title">Figure 16: Prevalence of violent discipline</h3>
+                    <img src="http://googleusercontent.com/file_content/6" alt="Prevalence of violent discipline chart" class="chart-image">
+                    <p class="chart-source">Source: Created by the Author with data from LSA</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
